@@ -1,0 +1,2 @@
+time,city,day,forecast,forecast_bucket,p_colder,p_warmer,balloon,extra,extra_ok
+2026-12-01T16:37:54+00:00,seattle,2026-12-01,49.33,48-49°F,0.2075,0.3467,Quillayute; Wa. 01 Dec 12Z,morning wind 12 kt (need 7+),True
