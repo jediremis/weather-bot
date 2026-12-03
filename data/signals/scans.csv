@@ -1,3 +1,4 @@
 time,city,day,forecast,forecast_bucket,p_colder,p_warmer,balloon,extra,extra_ok
 2026-12-01T16:37:54+00:00,seattle,2026-12-01,49.33,48-49°F,0.2075,0.3467,Quillayute; Wa. 01 Dec 12Z,morning wind 12 kt (need 7+),True
 2026-12-03T05:05:21+00:00,cape-town,2026-12-03,22.27,22°C,0.2354,0.1937,Cape Town Intnl. Airport 03 Dec 00Z,,True
+2026-12-03T18:00:11+00:00,seattle,2026-12-03,46.25,46-47°F,0.1886,0.3264,Quillayute; Wa. 03 Dec 12Z,morning wind 6 kt (need 7+),False
