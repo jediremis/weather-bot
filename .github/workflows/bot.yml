@@ -1,12 +1,14 @@
 name: weather signal bot
 
-# Runs every 30 minutes from 04:07 to 19:37 UTC. GitHub may drop scheduled runs when it is busy,
-# so many chances are given; each city is scanned once, on the first run inside 07:00-11:00 local
-# (Cape Town ~05 UTC, Munich ~05-06, London ~06-07, Atlanta ~11-12, Seattle ~14-15 UTC),
-# and finished bets are settled on every run. Paper only: it never trades.
+# Every 10 minutes in the hour after 07:00 local in each city (summer and winter time):
+#   05 UTC Cape Town, Munich (summer) | 06 UTC Munich (winter), London (summer) | 07 UTC London (winter)
+#   11 UTC Atlanta (summer) | 12 UTC Atlanta (winter) | 14 UTC Seattle (summer) | 15 UTC Seattle (winter)
+# plus catch-up runs every 30 minutes later in each 07:00-11:00 window, in case GitHub drops runs.
+# Each city is scanned once a day; finished bets are settled on every run. Paper only: never trades.
 on:
   schedule:
-    - cron: "7,37 4-19 * * *"
+    - cron: "3,13,23,33,43,53 5,6,7,11,12,14,15 * * *"
+    - cron: "18,48 8,9,13,16,17 * * *"
   workflow_dispatch:
     inputs:
       test_notify:
