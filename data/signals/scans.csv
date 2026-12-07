@@ -8,3 +8,4 @@ time,city,day,forecast,forecast_bucket,p_colder,p_warmer,balloon,extra,extra_ok
 2026-12-05T17:15:29+00:00,seattle,2026-12-05,47.81,48-49°F,0.1913,0.3778,no balloon,morning wind 3 kt (need 7+),False
 2026-12-06T14:16:03+00:00,atlanta,2026-12-06,72.37,72-73°F,0.1531,0.5247,no balloon,yesterday +5.1°F vs forecast (need +3.0),True
 2026-12-06T17:12:46+00:00,seattle,2026-12-06,47.74,48-49°F,0.1655,0.3542,no balloon,morning wind 0 kt (need 7+),False
+2026-12-07T16:46:18+00:00,seattle,2026-12-07,49.9,50-51°F,0.17,0.3608,Quillayute; Wa. 07 Dec 12Z,morning wind 7 kt (need 7+),True,11
