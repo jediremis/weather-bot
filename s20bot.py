@@ -434,10 +434,12 @@ def selftest():
             log(f"SELFTEST {city} failed: {exc}")
             worst.append((city, 99, 99))
     today_ok = 0
+    cache = {"model": {}}
     for city, m in MODELS.items():
         try:
             day = datetime.now(ZoneInfo(m["tz"])).date()
             dm = day_model(m, day)
+            cache["model"][f"{city}:{day.isoformat()}"] = dm
             log(f"TODAY {city} {day}: fc {dm['mu']:.1f} centre {dm['centre']:.1f} sd {dm['spread']:.2f} "
                 f"cloud {dm['cloud']}% rain {dm['rain']}mm wet={dm['wet']} {dm['balloon']}")
             today_ok += 1
@@ -448,7 +450,7 @@ def selftest():
             continue
         try:
             day = datetime.now(ZoneInfo(m["tz"])).date()
-            check_city(city, day, "dryrun", {}, test=True)
+            check_city(city, day, "dryrun", cache, test=True)
         except Exception as exc:
             log(f"DRYRUN {city} failed: {exc}")
     log(f"SELFTEST done: {today_ok}/{len(MODELS)} cities built today; per city (big diffs, missing): {worst}")
