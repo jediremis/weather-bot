@@ -47,10 +47,15 @@ log = SB.log
 notify = SB.notify
 
 
+BALLOON_DEADLINE = [float("inf")]      # stop trying the balloon server after this time (keeps runs short)
+
+
 def fetch_sounding(wmo: str, when: datetime, verbose: bool = False):
     """Wyoming sounding. 400/404 = no sounding at that time (no retry); 503/timeouts = server busy (retry, backing off)."""
     params = {"datetime": when.strftime("%Y-%m-%d %H:%M:%S"), "id": wmo, "type": "TEXT:LIST"}
     for attempt, wait in enumerate((0, 4, 10, 20)):
+        if time.time() + wait > BALLOON_DEADLINE[0]:
+            return None
         time.sleep(wait)
         try:
             r = C.SESSION.get(SB.WYOMING_NEW, params=params, timeout=40, headers={"User-Agent": "Mozilla/5.0 weather-bot"})
@@ -156,7 +161,9 @@ def day_model(m: dict, day: date) -> dict:
     if lead1.empty or pd.Timestamp(day) not in lead1.index:
         raise RuntimeError("no forecasts for today")
     truth = SB.daily_truth(m, SB.metar_obs(m, d0, day))
+    BALLOON_DEADLINE[0] = time.time() + 45
     bal, bal_note = SB.balloon_features(m, day)
+    BALLOON_DEADLINE[0] = float("inf")
     r = SB.features_for(m, day, lead1, truth, bal)
     p = m if bal else m["nob"]            # no balloon today -> the model trained without balloons
     x = np.array([r.get(f, np.nan) for f in p["features"]], dtype=float)
