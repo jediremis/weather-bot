@@ -415,18 +415,30 @@ def selftest():
 
 
 def balloontest():
-    for city, m in MODELS.items():
-        day = datetime.now(ZoneInfo(m["tz"])).date()
-        tz = ZoneInfo(m["tz"])
-        cut = datetime(day.year, day.month, day.day, 6, tzinfo=tz).astimezone(timezone.utc)
-        t = cut.replace(minute=0, second=0, microsecond=0)
-        while t.hour % 6:
-            t -= timedelta(hours=1)
-        log(f"{city}: cut {cut:%d %H:%M}Z")
-        for when in (t, t - timedelta(hours=6), t - timedelta(hours=12)):
-            for st in m["balloons"]:
-                if fetch_sounding(st["wmo"], when, verbose=True):
-                    break
+    """Print the raw Wyoming text layout for a few stations (to check the column parser)."""
+    for wmo, when in (("10868", datetime(2026, 11, 29, 0, tzinfo=timezone.utc)), ("68816", datetime(2026, 11, 30, 0, tzinfo=timezone.utc)),
+                      ("72501", datetime(2026, 11, 30, 0, tzinfo=timezone.utc))):
+        params = {"datetime": when.strftime("%Y-%m-%d %H:%M:%S"), "id": wmo, "type": "TEXT:LIST"}
+        for attempt in range(4):
+            r = C.SESSION.get(SB.WYOMING_NEW, params=params, timeout=40, headers={"User-Agent": "Mozilla/5.0 weather-bot"})
+            if r.status_code == 200:
+                break
+            time.sleep(8)
+        txt = r.text
+        up = txt.upper()
+        pre = txt[up.find("<PRE>") + 5: up.find("</PRE>")] if "<PRE>" in up else txt[:2000]
+        lines = pre.splitlines()
+        log(f"RAW {wmo} {when:%d %H}Z HTTP {r.status_code}, {len(lines)} lines")
+        for ln in lines[:14]:
+            log("RAW| " + ln)
+        mid = [ln for ln in lines if ln[:7].strip() in ("925.0", "850.0", "700.0")]
+        for ln in mid[:6]:
+            log("RAW| " + ln)
+        rows = SB._parse_sounding(txt)
+        if rows:
+            import balloons as B
+            B.STATIONS["X"] = wmo
+            log(f"FEAT {wmo}: {B.features({'station': 'X', 'time': when, 'lv': rows})}")
 
 
 def main():
