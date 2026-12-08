@@ -9,3 +9,6 @@ time,city,day,forecast,forecast_bucket,p_colder,p_warmer,balloon,extra,extra_ok
 2026-12-06T14:16:03+00:00,atlanta,2026-12-06,72.37,72-73°F,0.1531,0.5247,no balloon,yesterday +5.1°F vs forecast (need +3.0),True
 2026-12-06T17:12:46+00:00,seattle,2026-12-06,47.74,48-49°F,0.1655,0.3542,no balloon,morning wind 0 kt (need 7+),False
 2026-12-07T16:46:18+00:00,seattle,2026-12-07,49.9,50-51°F,0.17,0.3608,Quillayute; Wa. 07 Dec 12Z,morning wind 7 kt (need 7+),True,11
+2026-12-08T08:44:16+00:00,london,2026-12-08,9.19,9°C,0.2075,0.3655,no balloon,,True
+2026-12-08T08:44:31+00:00,munich,2026-12-08,1.43,1°C,0.411,0.2482,Oberschleia Heim (Aerology) 08 Dec 00Z,,True
+2026-12-08T08:44:39+00:00,cape-town,2026-12-08,26.77,27°C,0.3942,0.1514,Cape Town Intnl. Airport 08 Dec 00Z,,True
