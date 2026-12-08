@@ -48,28 +48,23 @@ notify = SB.notify
 
 
 def fetch_sounding(wmo: str, when: datetime, verbose: bool = False):
-    """Wyoming sounding with retries (the first try often fails or times out)."""
-    tries = [
-        (SB.WYOMING_NEW, {"datetime": when.strftime("%Y-%m-%d %H:%M:%S"), "id": wmo, "type": "TEXT:LIST"}),
-        (SB.WYOMING_OLD, {"region": "naconf", "TYPE": "TEXT:LIST", "YEAR": when.strftime("%Y"),
-                          "MONTH": when.strftime("%m"), "FROM": when.strftime("%d%H"), "TO": when.strftime("%d%H"),
-                          "STNM": wmo}),
-    ]
-    for attempt in range(2):
-        for url, params in tries:
-            try:
-                r = C.SESSION.get(url, params=params, timeout=30, headers={"User-Agent": "Mozilla/5.0 weather-bot"})
-                rows = SB._parse_sounding(r.text) if r.status_code == 200 else None
-                if verbose:
-                    log(f"   {wmo} {when:%d %H}Z {url.split('/')[-1]} try{attempt}: HTTP {r.status_code}, {len(r.text)} bytes, "
-                        f"{'<pre> found' if '<PRE>' in r.text.upper() else 'no <pre>'}, rows {len(rows) if rows else 0}"
-                        + ("" if rows or r.status_code != 200 else f" | {r.text[:120].strip()!r}"))
-                if rows:
-                    return rows
-            except Exception as exc:
-                if verbose:
-                    log(f"   {wmo} {when:%d %H}Z {url.split('/')[-1]} try{attempt}: {type(exc).__name__} {exc}")
-        time.sleep(3)
+    """Wyoming sounding. 400/404 = no sounding at that time (no retry); 503/timeouts = server busy (retry, backing off)."""
+    params = {"datetime": when.strftime("%Y-%m-%d %H:%M:%S"), "id": wmo, "type": "TEXT:LIST"}
+    for attempt, wait in enumerate((0, 4, 10, 20)):
+        time.sleep(wait)
+        try:
+            r = C.SESSION.get(SB.WYOMING_NEW, params=params, timeout=40, headers={"User-Agent": "Mozilla/5.0 weather-bot"})
+        except Exception as exc:
+            if verbose:
+                log(f"   {wmo} {when:%d %H}Z try{attempt}: {type(exc).__name__}")
+            continue
+        rows = SB._parse_sounding(r.text) if r.status_code == 200 else None
+        if verbose:
+            log(f"   {wmo} {when:%d %H}Z try{attempt}: HTTP {r.status_code}, rows {len(rows) if rows else 0}")
+        if rows:
+            return rows
+        if r.status_code in (400, 404) or (r.status_code == 200 and not rows):
+            return None                      # no sounding for this time / station
     return None
 
 
@@ -123,15 +118,17 @@ def day_model(m: dict, day: date) -> dict:
     truth = SB.daily_truth(m, SB.metar_obs(m, d0, day))
     bal, bal_note = SB.balloon_features(m, day)
     r = SB.features_for(m, day, lead1, truth, bal)
-    x = np.array([r.get(f, np.nan) for f in m["features"]], dtype=float)
-    x = np.where(np.isnan(x), np.array(m["median"]), x)
-    mean_shift = float(np.array(m["coef"]) @ ((x - np.array(m["mean"])) / np.array(m["scale"])) + m["intercept"])
-    y = np.array([r.get(f, np.nan) for f in m["sd_features"]], dtype=float)
-    y = np.where(np.isnan(y), np.array(m["sd_median"]), y)
-    spread = m["sd_k"] * math.exp(float(np.array(m["sd_coef"]) @ ((y - np.array(m["sd_mean"])) / np.array(m["sd_scale"])) + m["sd_intercept"]))
+    p = m if bal else m["nob"]            # no balloon today -> the model trained without balloons
+    x = np.array([r.get(f, np.nan) for f in p["features"]], dtype=float)
+    x = np.where(np.isnan(x), np.array(p["median"]), x)
+    mean_shift = float(np.array(p["coef"]) @ ((x - np.array(p["mean"])) / np.array(p["scale"])) + p["intercept"])
+    y = np.array([r.get(f, np.nan) for f in p["sd_features"]], dtype=float)
+    y = np.where(np.isnan(y), np.array(p["sd_median"]), y)
+    spread = p["sd_k"] * math.exp(float(np.array(p["sd_coef"]) @ ((y - np.array(p["sd_mean"])) / np.array(p["sd_scale"])) + p["sd_intercept"]))
     wb = 2 if m["unit"] == "F" else 1
     out = dict(mu=float(r["mu"]), shift=mean_shift, spread=spread, centre=float(r["mu"]) + mean_shift,
-               fcb=int(math.floor(round(r["mu"]) / wb)), balloon=bal_note)
+               fcb=int(math.floor(round(r["mu"]) / wb)), balloon=bal_note,
+               model="with balloon" if bal else "no-balloon backup")
     out.update(wet_check(m, day))
     return out
 
@@ -183,7 +180,7 @@ def check_city(city: str, day: date, check: str, state: dict, test: bool = False
     unit = "°F" if m["unit"] == "F" else "°C"
     row = dict(time=datetime.now(timezone.utc).isoformat(timespec="seconds"), city=city, day=day.isoformat(), check=check,
                forecast=round(dm["mu"], 2), model_centre=round(dm["centre"], 2), spread=round(dm["spread"], 2),
-               cloud=dm["cloud"], rain=dm["rain"], wet=dm["wet"], balloon=dm["balloon"], test=test)
+               cloud=dm["cloud"], rain=dm["rain"], wet=dm["wet"], balloon=dm["balloon"], model=dm.get("model", ""), test=test)
     signals = []
     if dm["wet"]:
         bought = set(state.get("bought", {}).get(key, []))
@@ -214,15 +211,16 @@ def check_city(city: str, day: date, check: str, state: dict, test: bool = False
         pd.DataFrame([row]).to_csv(SCANS, mode="a", header=not SCANS.exists(), index=False)
         if signals:
             pd.DataFrame(signals).to_csv(SIGNALS, mode="a", header=not SIGNALS.exists(), index=False)
+    send = notify if not test else (lambda t, b: log(f"DRYRUN {t} | {b}"))
     for s in signals:
         c = lambda v: f"{v * 100:.1f}c" if v < 0.1 else f"{v * 100:.0f}c" if abs(v * 100 - round(v * 100)) < 0.05 else f"{v * 100:.1f}c"
-        notify(f"{'[TEST] ' if test else ''}BUY YES - {m['name']} {s['bucket']} ({day:%d %b}, {check} check)",
+        send(f"{'[TEST] ' if test else ''}BUY YES - {m['name']} {s['bucket']} ({day:%d %b}, {check} check)",
                f"Signal price {c(s['price'])}.\n"
                f"1) Buy now at {c(s['buy_1c'])} (+1c), cancel what does not fill; retry {c(s['buy_1c'])} every minute for 10 min.\n"
                f"2) Then limit order at {c(s['buy_2c'])} (+2c) for 1 hour. Never above {c(s['max_price'])}.\n"
                f"Model {s['model_p']:.0%} vs market {s['price']:.0%} (gap {s['gap'] * 100:.0f} pts). "
                f"Forecast {dm['mu']:.1f}{unit}, model centre {dm['centre']:.1f}{unit}. "
-               f"Wet day: cloud {dm['cloud']:.0f}%, rain {dm['rain']:.1f} mm.\n"
+               f"Wet day: cloud {dm['cloud']:.0f}%, rain {dm['rain']:.1f} mm. Balloon: {dm['balloon']}.\n"
                f"Order book now: ${s['avail_1c']:.0f} at <= {c(s['buy_1c'])}, ${s['avail_2c']:.0f} at <= {c(s['buy_2c'])}."
                f"{'' if s['icao_in_rules'] else ' CHECK THE STATION IN THE RULES!'}")
     log(f"{city} {day} {check}: wet={dm['wet']} (cloud {dm['cloud']}%, rain {dm['rain']}mm) "
@@ -405,6 +403,14 @@ def selftest():
             today_ok += 1
         except Exception as exc:
             log(f"TODAY {city} failed: {exc}")
+    for city, m in MODELS.items():
+        if m.get("paused"):
+            continue
+        try:
+            day = datetime.now(ZoneInfo(m["tz"])).date()
+            check_city(city, day, "dryrun", {}, test=True)
+        except Exception as exc:
+            log(f"DRYRUN {city} failed: {exc}")
     log(f"SELFTEST done: {today_ok}/{len(MODELS)} cities built today; per city (big diffs, missing): {worst}")
 
 
