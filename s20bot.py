@@ -42,7 +42,7 @@ CHECKS = {"9am": (9.0, 10.5), "11am": (11.0, 12.5)}      # local-time windows fo
 PRICE_MIN, PRICE_MAX, GAP_MIN, GAP_MAX, STAKE = 0.10, 0.30, 0.16, 0.30, 100.0
 WET_CLOUD, WET_RAIN = 60.0, 0.2
 WX_MODELS = ["ecmwf_ifs025", "gfs_seamless", "icon_seamless"]
-SUMMARY_AFTER = 21.25          # Vilnius time: send the daily summary on the first run after 21:15
+SUMMARY_AFTER = 21.0           # Vilnius time: daily summary on the first run after 21:00 (after the US West 11am checks)
 log = SB.log
 notify = SB.notify
 
