@@ -227,7 +227,7 @@ def check_city(city: str, day: date, check: str, state: dict, test: bool = False
     unit = "°F" if m["unit"] == "F" else "°C"
     row = dict(time=datetime.now(timezone.utc).isoformat(timespec="seconds"), city=city, day=day.isoformat(), check=check,
                forecast=round(dm["mu"], 2), model_centre=round(dm["centre"], 2), spread=round(dm["spread"], 2),
-               cloud=dm["cloud"], rain=dm["rain"], wet=dm["wet"], balloon=dm["balloon"], model=dm.get("model", ""), test=test)
+               cloud=dm["cloud"], rain=dm["rain"], wet=dm["wet"], balloon=dm["balloon"], model=dm.get("model", ""), test=test, market_buckets="")
     signals = []
     if dm["wet"]:
         bought = set(state.get("bought", {}).get(key, []))
