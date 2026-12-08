@@ -47,6 +47,35 @@ log = SB.log
 notify = SB.notify
 
 
+def fetch_sounding(wmo: str, when: datetime, verbose: bool = False):
+    """Wyoming sounding with retries (the first try often fails or times out)."""
+    tries = [
+        (SB.WYOMING_NEW, {"datetime": when.strftime("%Y-%m-%d %H:%M:%S"), "id": wmo, "type": "TEXT:LIST"}),
+        (SB.WYOMING_OLD, {"region": "naconf", "TYPE": "TEXT:LIST", "YEAR": when.strftime("%Y"),
+                          "MONTH": when.strftime("%m"), "FROM": when.strftime("%d%H"), "TO": when.strftime("%d%H"),
+                          "STNM": wmo}),
+    ]
+    for attempt in range(2):
+        for url, params in tries:
+            try:
+                r = C.SESSION.get(url, params=params, timeout=30, headers={"User-Agent": "Mozilla/5.0 weather-bot"})
+                rows = SB._parse_sounding(r.text) if r.status_code == 200 else None
+                if verbose:
+                    log(f"   {wmo} {when:%d %H}Z {url.split('/')[-1]} try{attempt}: HTTP {r.status_code}, {len(r.text)} bytes, "
+                        f"{'<pre> found' if '<PRE>' in r.text.upper() else 'no <pre>'}, rows {len(rows) if rows else 0}"
+                        + ("" if rows or r.status_code != 200 else f" | {r.text[:120].strip()!r}"))
+                if rows:
+                    return rows
+            except Exception as exc:
+                if verbose:
+                    log(f"   {wmo} {when:%d %H}Z {url.split('/')[-1]} try{attempt}: {type(exc).__name__} {exc}")
+        time.sleep(3)
+    return None
+
+
+SB.fetch_sounding = fetch_sounding
+
+
 def cost_of(price: float) -> float:
     return price + 0.05 * price * (1 - price)
 
@@ -379,6 +408,21 @@ def selftest():
     log(f"SELFTEST done: {today_ok}/{len(MODELS)} cities built today; per city (big diffs, missing): {worst}")
 
 
+def balloontest():
+    for city, m in MODELS.items():
+        day = datetime.now(ZoneInfo(m["tz"])).date()
+        tz = ZoneInfo(m["tz"])
+        cut = datetime(day.year, day.month, day.day, 6, tzinfo=tz).astimezone(timezone.utc)
+        t = cut.replace(minute=0, second=0, microsecond=0)
+        while t.hour % 6:
+            t -= timedelta(hours=1)
+        log(f"{city}: cut {cut:%d %H:%M}Z")
+        for when in (t, t - timedelta(hours=6), t - timedelta(hours=12)):
+            for st in m["balloons"]:
+                if fetch_sounding(st["wmo"], when, verbose=True):
+                    break
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cron", action="store_true")
@@ -386,11 +430,14 @@ def main():
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--test-notify", action="store_true")
     ap.add_argument("--summary", action="store_true")
+    ap.add_argument("--balloontest", action="store_true")
     a = ap.parse_args()
     if a.test_notify:
         return notify("Strategy 20 bot", "Test message - it works.")
     if a.selftest:
         return selftest()
+    if a.balloontest:
+        return balloontest()
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     if a.summary:
         summary(state, force=True)

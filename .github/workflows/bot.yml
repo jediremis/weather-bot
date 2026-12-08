@@ -11,7 +11,7 @@ on:
       mode:
         description: "cron = normal run, selftest = check the models, summary = send the daily summary now, test-notify = test message"
         type: choice
-        options: [cron, selftest, summary, test-notify]
+        options: [cron, selftest, summary, test-notify, balloontest]
         default: cron
 
 permissions:
