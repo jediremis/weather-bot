@@ -71,6 +71,46 @@ def fetch_sounding(wmo: str, when: datetime, verbose: bool = False):
 SB.fetch_sounding = fetch_sounding
 
 
+def parse_sounding(txt: str):
+    """Wyoming TEXT:LIST table -> levels. Columns are found by name; wind speed is converted
+    to m/s only when the header says knots (SKNT). The new Wyoming service already gives m/s."""
+    up = txt.upper()
+    if "<PRE>" not in up:
+        return None
+    pre = txt[up.find("<PRE>") + 5: up.find("</PRE>")]
+    lines = pre.splitlines()
+    head = next((ln for ln in lines if "PRES" in ln and "HGHT" in ln), None)
+    names = head.split() if head else ["PRES", "HGHT", "TEMP", "DWPT", "RELH", "MIXR", "DRCT", "SKNT"]
+    units = next((ln for ln in lines if ln.strip().startswith("hPa")), "")
+    knots = "KNOT" in units.upper() or ("SKNT" in names and "M/S" not in units.upper())
+    spd_name = next((n for n in ("SKNT", "SPED", "SPD") if n in names), names[7] if len(names) > 7 else "SKNT")
+    idx = {n: i for i, n in enumerate(names)}
+    rows, started = [], False
+    for ln in lines:
+        if ln.strip().startswith("hPa"):
+            started = True
+            continue
+        if not started or ln.startswith("---") or len(ln) < 50:
+            continue
+
+        def col(name):
+            i = idx.get(name)
+            if i is None:
+                return np.nan
+            try:
+                return float(ln[i * 7:(i + 1) * 7].strip())
+            except ValueError:
+                return np.nan
+        p, z, t, td, drct, spd = col("PRES"), col("HGHT"), col("TEMP"), col("DWPT"), col("DRCT"), col(spd_name)
+        rows.append(dict(surface=not rows, p=p, z=z, t=t,
+                         dpd=(t - td) if not (math.isnan(t) or math.isnan(td)) else np.nan,
+                         wdir=drct, wspd=(spd * 0.5144 if knots else spd) if not math.isnan(spd) else np.nan))
+    return rows if len(rows) >= 5 else None
+
+
+SB._parse_sounding = parse_sounding
+
+
 def cost_of(price: float) -> float:
     return price + 0.05 * price * (1 - price)
 
