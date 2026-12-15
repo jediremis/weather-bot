@@ -11,10 +11,62 @@
    "cloud": 81.4,
    "rain": 0.0,
    "wet": true
+  },
+  "nyc:2026-12-15": {
+   "mu": 62.52285714285715,
+   "shift": 1.9167828177431125,
+   "spread": 1.931653862851774,
+   "centre": 64.43963996060026,
+   "fcb": 31,
+   "balloon": "Upton; Ny. 15 Dec 00Z",
+   "model": "with balloon",
+   "cloud": 100.0,
+   "rain": 5.73,
+   "wet": true
+  },
+  "miami:2026-12-15": {
+   "mu": 80.39428571428572,
+   "shift": 1.5389866667199552,
+   "spread": 1.508438478087196,
+   "centre": 81.93327238100566,
+   "fcb": 40,
+   "balloon": "no balloon",
+   "model": "no-balloon backup",
+   "cloud": 99.9,
+   "rain": 9.27,
+   "wet": true
+  },
+  "toronto:2026-12-15": {
+   "mu": 3.142857142857143,
+   "shift": 1.014630689587514,
+   "spread": 1.076339903731125,
+   "centre": 4.157487832444657,
+   "fcb": 3,
+   "balloon": "Buffalo/Greater Buffalo Int.; 15 Dec 00Z",
+   "model": "with balloon",
+   "cloud": 94.6,
+   "rain": 0.0,
+   "wet": true
+  },
+  "panama-city:2026-12-15": {
+   "mu": 32.971428571428575,
+   "shift": 0.5499390414932053,
+   "spread": 1.0367934698327603,
+   "centre": 33.52136761292178,
+   "fcb": 33,
+   "balloon": "no balloon",
+   "model": "no-balloon backup",
+   "cloud": 49.5,
+   "rain": 0.7,
+   "wet": true
   }
  },
  "done": {
-  "mexico-city:2026-12-15:9am": "2026-12-15T15:32:09+00:00"
+  "mexico-city:2026-12-15:9am": "2026-12-15T15:32:09+00:00",
+  "nyc:2026-12-15:11am": "2026-12-15T16:04:00+00:00",
+  "miami:2026-12-15:11am": "2026-12-15T16:05:45+00:00",
+  "toronto:2026-12-15:11am": "2026-12-15T16:06:23+00:00",
+  "panama-city:2026-12-15:11am": "2026-12-15T16:07:25+00:00"
  },
  "bought": {},
  "fails": {}

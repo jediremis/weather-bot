@@ -4,3 +4,7 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-08T14:22:00+00:00,toronto,2026-12-08,9am,5.0,6.24,0.96,70.4,0.0,True,Buffalo/Greater Buffalo Int.; 08 Dec 00Z,with balloon,False,11
 2026-12-08T14:22:31+00:00,panama-city,2026-12-08,9am,31.96,32.51,1.03,57.9,2.44,True,no balloon,no-balloon backup,False,11
 2026-12-15T15:31:51+00:00,mexico-city,2026-12-15,9am,22.83,23.11,0.91,81.4,0.0,True,no balloon,no-balloon backup,False,11
+2026-12-15T16:03:18+00:00,nyc,2026-12-15,11am,62.52,64.44,1.93,100.0,5.73,True,Upton; Ny. 15 Dec 00Z,with balloon,False,11
+2026-12-15T16:05:02+00:00,miami,2026-12-15,11am,80.39,81.93,1.51,99.9,9.27,True,no balloon,no-balloon backup,False,11
+2026-12-15T16:05:53+00:00,toronto,2026-12-15,11am,3.14,4.16,1.08,94.6,0.0,True,Buffalo/Greater Buffalo Int.; 15 Dec 00Z,with balloon,False,11
+2026-12-15T16:06:49+00:00,panama-city,2026-12-15,11am,32.97,33.52,1.04,49.5,0.7,True,no balloon,no-balloon backup,False,11
