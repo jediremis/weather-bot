@@ -15,3 +15,4 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-15T19:02:30+00:00,los-angeles,2026-12-15,11am,72.53,74.76,2.0,0.3,0.0,False,San Diego/Miramar; Nas; Ca. 15 Dec 12Z,with balloon,False,
 2026-12-15T19:02:30+00:00,san-francisco,2026-12-15,11am,58.54,58.29,2.03,54.0,0.0,False,Oakland/Metrop. Oakland Int.; 15 Dec 12Z,with balloon,False,
 2026-12-15T19:02:30+00:00,seattle,2026-12-15,11am,47.79,48.8,1.55,24.5,0.02,False,no balloon,no-balloon backup,False,
+2026-12-15T20:02:47+00:00,wellington,2026-12-16,9am,19.84,21.18,0.8,20.6,0.0,False,Paraparaumu Aerodrome 15 Dec 12Z,with balloon,False,
