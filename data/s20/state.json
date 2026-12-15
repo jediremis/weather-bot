@@ -1,6 +1,21 @@
 {
- "model": {},
- "done": {},
+ "model": {
+  "mexico-city:2026-12-15": {
+   "mu": 22.82857142857143,
+   "shift": 0.28568085882264393,
+   "spread": 0.9054363301595426,
+   "centre": 23.114252287394073,
+   "fcb": 23,
+   "balloon": "no balloon",
+   "model": "no-balloon backup",
+   "cloud": 81.4,
+   "rain": 0.0,
+   "wet": true
+  }
+ },
+ "done": {
+  "mexico-city:2026-12-15:9am": "2026-12-15T15:32:09+00:00"
+ },
  "bought": {},
  "fails": {}
 }
