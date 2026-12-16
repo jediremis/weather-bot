@@ -77,45 +77,44 @@ def fetch_sounding(wmo: str, when: datetime, verbose: bool = False):
 SB.fetch_sounding = fetch_sounding
 
 
-PRICE_LOG = []
+DATA_API = "https://data-api.polymarket.com/v2/prices-history"   # the old CLOB price history was retired (Dec 2026)
+
+
+def price_series(token: str, start: int, end: int, bucket: int = 60) -> list[tuple[int, float]]:
+    j = C.get_json(DATA_API, {"token_id": token, "start": start, "end": end, "bucket_seconds": bucket}, retries=2, timeout=20) or {}
+    return [(int(r["timestamp"]), float(r["price"])) for r in (j.get("data") or []) if r.get("price") is not None]
 
 
 def yes_price(token: str, verbose: bool = False) -> float | None:
-    """YES price like the backtest (last point of the CLOB price history), with fallbacks."""
+    """Latest YES price (same series the backtest used), from the Data API v2."""
     now = int(time.time())
-    tries = [
-        ("history 6h", f"{C.CLOB}/prices-history", {"market": token, "startTs": now - 6 * 3600, "endTs": now, "fidelity": 1}),
-        ("history 1d", f"{C.CLOB}/prices-history", {"market": token, "interval": "1d", "fidelity": 5}),
-        ("history max", f"{C.CLOB}/prices-history", {"market": token, "interval": "max", "fidelity": 60}),
-    ]
-    for name, url, params in tries:
-        try:
-            r = C.SESSION.get(url, params=params, timeout=20)
-            j = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
-            h = (j or {}).get("history") or []
-            if verbose:
-                log(f"   {name}: HTTP {r.status_code}, {len(h)} points, body {r.text[:150]!r}")
-            if h:
-                last = h[-1]
-                if now - int(last.get("t", now)) < 12 * 3600:
-                    return float(last["p"])
-        except Exception as exc:
-            if verbose:
-                log(f"   {name}: {type(exc).__name__} {exc}")
-    for name, url, params in (("last trade", f"{C.CLOB}/last-trade-price", {"token_id": token}),
-                              ("midpoint", f"{C.CLOB}/midpoint", {"token_id": token})):
-        try:
-            r = C.SESSION.get(url, params=params, timeout=20)
-            j = r.json()
-            if verbose:
-                log(f"   {name}: HTTP {r.status_code}, body {r.text[:150]!r}")
-            v = j.get("price") if name == "last trade" else j.get("mid")
-            if v not in (None, "", "0"):
-                PRICE_LOG.append(name)
-                return float(v)
-        except Exception as exc:
-            if verbose:
-                log(f"   {name}: {type(exc).__name__} {exc}")
+    try:
+        r = C.SESSION.get(DATA_API, params={"token_id": token, "as_of": now}, timeout=20)
+        rows = (r.json() or {}).get("data") or []
+        if verbose:
+            log(f"   as_of: HTTP {r.status_code}, body {r.text[:160]!r}")
+        if rows and now - int(rows[-1]["timestamp"]) < 12 * 3600:
+            return float(rows[-1]["price"])
+    except Exception as exc:
+        if verbose:
+            log(f"   as_of: {type(exc).__name__} {exc}")
+    try:
+        pts = price_series(token, now - 6 * 3600, now + 60)
+        if verbose:
+            log(f"   window 6h: {len(pts)} points, last {pts[-1] if pts else None}")
+        if pts:
+            return pts[-1][1]
+    except Exception as exc:
+        if verbose:
+            log(f"   window 6h: {type(exc).__name__} {exc}")
+    try:                                     # last resort: a real last trade (side is empty when there was none)
+        j = C.get_json(f"{C.CLOB}/last-trade-price", {"token_id": token}, retries=1, timeout=15) or {}
+        if verbose:
+            log(f"   last trade: {j}")
+        if j.get("side") and j.get("price") not in (None, ""):
+            return float(j["price"])
+    except Exception:
+        pass
     return None
 
 
@@ -379,9 +378,11 @@ def settle():
             pnl = STAKE / pay - STAKE if yes_won else -STAKE
             # would the +2c order have filled in the hour after the 10-minute retries?
             t0 = int(datetime.fromisoformat(s["time"]).timestamp()) + 600
-            h = (C.get_json(f"{C.CLOB}/prices-history", {"market": s["yes_token"], "startTs": t0, "endTs": t0 + 3600,
-                                                          "fidelity": 1}, retries=2, timeout=20) or {}).get("history") or []
-            low = min((float(x["p"]) for x in h), default=None)
+            try:
+                h = price_series(s["yes_token"], t0, t0 + 3600)
+            except Exception:
+                h = []
+            low = min((p for _, p in h), default=None)
             S.loc[i, ["settled", "won", "pnl", "fill_2c_hour"]] = [
                 datetime.now(timezone.utc).isoformat(timespec="seconds"), "yes" if yes_won else "no", f"{pnl:.2f}",
                 "" if low is None else ("yes" if low <= float(s["buy_2c"]) + 1e-9 else "no")]
