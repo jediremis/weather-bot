@@ -37,6 +37,7 @@ MODELS = json.loads((ROOT / "s20_models.json").read_text())
 OUT = C.DATA / "s20"
 OUT.mkdir(parents=True, exist_ok=True)
 SIGNALS, SCANS, STATE, FILLS = OUT / "signals.csv", OUT / "scans.csv", OUT / "state.json", OUT / "fills.csv"
+BUCKETS = OUT / "buckets.csv"          # every bucket looked at on wet days (to compare live with the backtest)
 VILNIUS = ZoneInfo("Europe/Vilnius")
 CHECKS = {"9am": (9.0, 10.5), "11am": (11.0, 12.5)}      # local-time windows for each check
 PRICE_MIN, PRICE_MAX, GAP_MIN, GAP_MAX, STAKE = 0.10, 0.30, 0.16, 0.30, 100.0
@@ -227,22 +228,25 @@ def check_city(city: str, day: date, check: str, state: dict, test: bool = False
     unit = "°F" if m["unit"] == "F" else "°C"
     row = dict(time=datetime.now(timezone.utc).isoformat(timespec="seconds"), city=city, day=day.isoformat(), check=check,
                forecast=round(dm["mu"], 2), model_centre=round(dm["centre"], 2), spread=round(dm["spread"], 2),
-               cloud=dm["cloud"], rain=dm["rain"], wet=dm["wet"], balloon=dm["balloon"], model=dm.get("model", ""), test=test, market_buckets="")
+               cloud=dm["cloud"], rain=dm["rain"], wet=dm["wet"], balloon=dm["balloon"], model=dm.get("model", ""), test=test, market_buckets="", closest="")
     signals = []
     if dm["wet"]:
         bought = set(state.get("bought", {}).get(key, []))
         mk = SB.market(m, day)
         row["market_buckets"] = len(mk)
+        seen = []
         for b in mk:
             pos = position(m, dm, b["lo"], b["hi"])
-            if pos == "colder" or b["bucket"] in bought:
-                continue
             yp = SB.yes_price(b["yes_token"])
-            if yp is None or not (PRICE_MIN <= yp < PRICE_MAX):
-                continue
             p = bucket_prob(dm, b["lo"], b["hi"])
-            gap = p - cost_of(min(yp + 0.01, 0.999))
-            if not (GAP_MIN <= gap < GAP_MAX):
+            gap = None if yp is None else p - cost_of(min(yp + 0.01, 0.999))
+            why = ("colder bucket" if pos == "colder" else "already bought" if b["bucket"] in bought
+                   else "no price" if yp is None else "price outside 10-30c" if not (PRICE_MIN <= yp < PRICE_MAX)
+                   else "gap too small" if gap < GAP_MIN else "gap above 30" if gap >= GAP_MAX else "SIGNAL")
+            seen.append(dict(time=row["time"], city=city, day=day.isoformat(), check=check, bucket=b["bucket"], position=pos,
+                             price=None if yp is None else round(yp, 3), model_p=round(p, 4),
+                             gap=None if gap is None else round(gap, 4), result=why, test=test))
+            if why != "SIGNAL":
                 continue
             asks = book_asks(b["yes_token"])
             mx = max_price(p)
@@ -254,6 +258,14 @@ def check_city(city: str, day: date, check: str, state: dict, test: bool = False
             signals.append(sig)
             if not test:
                 state.setdefault("bought", {}).setdefault(key, []).append(b["bucket"])
+    if dm["wet"]:
+        cand = [x for x in seen if x["position"] != "colder" and x["gap"] is not None]
+        if cand:
+            best = max(cand, key=lambda x: x["gap"] if PRICE_MIN <= (x["price"] or 0) < PRICE_MAX else x["gap"] - 1)
+            row["closest"] = (f"{best['bucket']}: model {best['model_p']:.0%}, price {best['price'] * 100:.0f}c, "
+                              f"gap {best['gap'] * 100:.0f} pts ({best['result']})")
+        if not test and seen:
+            pd.DataFrame(seen).to_csv(BUCKETS, mode="a", header=not BUCKETS.exists(), index=False)
     if not test:
         pd.DataFrame([row]).to_csv(SCANS, mode="a", header=not SCANS.exists(), index=False)
         if signals:
@@ -364,6 +376,12 @@ def summary(state: dict, force: bool = False):
             month = st[st.day.astype(str).str[:7] == now_v.strftime("%Y-%m")]
             lines.append(f"Paper results so far: {len(st)} settled, {(st.won == 'yes').sum()} won, total {pnl.sum():+,.0f} "
                          f"(this month {pd.to_numeric(month.pnl, errors='coerce').sum():+,.0f}).")
+    if SCANS.exists():
+        sc2 = pd.read_csv(SCANS)
+        sc2 = sc2[(pd.to_datetime(sc2.time, utc=True) >= since) & sc2.get("closest", pd.Series(dtype=str)).notna()]
+        if len(sc2):
+            sc2 = sc2.drop_duplicates(["city", "day"], keep="last")
+            lines.append("Closest misses on wet days:\n" + "\n".join(f"- {MODELS[r.city]['name']} {r.closest}" for r in sc2.itertuples()))
     paused = [m["name"] for m in MODELS.values() if m.get("paused")]
     if paused:
         lines.append("Paused: " + ", ".join(paused))
