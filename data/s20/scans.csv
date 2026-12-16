@@ -44,3 +44,7 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,69.85,72.47,1.34,97.7,0.32,True,Miami; Fl (72202-0) 16 Dec 00Z,with balloon,False,11,
 2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,1.59,2.06,0.88,81.9,0.0,True,Buffalo/Greater Buffalo Int.; 16 Dec 00Z,with balloon,False,11,
 2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,32.81,33.3,1.03,75.9,0.07,True,no balloon,no-balloon backup,False,11,
+2026-12-16T17:02:44+00:00,los-angeles,2026-12-16,9am,74.45,75.47,1.97,17.7,0.0,False,San Diego/Miramar; Nas; Ca. 16 Dec 12Z,with balloon,False,,
+2026-12-16T17:03:35+00:00,san-francisco,2026-12-16,9am,58.51,56.39,2.1,39.9,0.0,False,Oakland/Metrop. Oakland Int.; 16 Dec 12Z,with balloon,False,,
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,44.52,45.37,1.63,94.7,8.63,True,Quillayute; Wa. 16 Dec 12Z,with balloon,False,11,
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,23.71,23.88,0.87,75.7,0.0,True,no balloon,no-balloon backup,False,11,

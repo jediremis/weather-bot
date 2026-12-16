@@ -98,3 +98,25 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,37°C,warmer,,0.0009,,no price,False
 2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,38°C,warmer,,0.0,,no price,False
 2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,39°C or higher,warmer,,0.0,,no price,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,35°F or below,colder,,0.0,,colder bucket,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,36-37°F,colder,,0.0,,colder bucket,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,38-39°F,colder,,0.0002,,colder bucket,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,40-41°F,colder,,0.0085,,colder bucket,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,42-43°F,colder,,0.1167,,colder bucket,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,44-45°F,forecast,,0.4072,,no price,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,46-47°F,warmer,,0.3727,,no price,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,48-49°F,warmer,,0.0892,,no price,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,50-51°F,warmer,,0.0054,,no price,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,52-53°F,warmer,,0.0001,,no price,False
+2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,54°F or higher,warmer,,0.0,,no price,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,16°C or below,colder,,0.0,,colder bucket,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,17°C,colder,,0.0,,colder bucket,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,18°C,colder,,0.0,,colder bucket,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,19°C,colder,,0.0,,colder bucket,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,20°C,colder,,0.0,,colder bucket,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,21°C,colder,,0.003,,colder bucket,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,22°C,colder,,0.053,,colder bucket,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,23°C,colder,,0.2748,,colder bucket,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,24°C,forecast,,0.4314,,no price,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,25°C,warmer,,0.2066,,no price,False
+2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,26°C or higher,warmer,,0.0311,,no price,False
