@@ -120,3 +120,14 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,24°C,forecast,,0.4314,,no price,False
 2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,25°C,warmer,,0.2066,,no price,False
 2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,26°C or higher,warmer,,0.0311,,no price,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,35°F or below,colder,0.5,0.0,-0.5225,colder bucket,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,36-37°F,colder,0.5,0.0,-0.5225,colder bucket,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,38-39°F,colder,0.5,0.0002,-0.5223,colder bucket,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,40-41°F,colder,0.5,0.0085,-0.514,colder bucket,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,42-43°F,colder,0.145,0.1167,-0.0449,colder bucket,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,44-45°F,forecast,0.52,0.4072,-0.1352,price outside 10-30c,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,46-47°F,warmer,0.35,0.3727,0.0012,price outside 10-30c,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,48-49°F,warmer,0.012,0.0892,0.0661,price outside 10-30c,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,50-51°F,warmer,0.012,0.0054,-0.0177,price outside 10-30c,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,52-53°F,warmer,0.001,0.0001,-0.0115,price outside 10-30c,False
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,54°F or higher,warmer,0.002,0.0,-0.0126,price outside 10-30c,False

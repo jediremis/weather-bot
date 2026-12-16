@@ -48,3 +48,6 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-16T17:03:35+00:00,san-francisco,2026-12-16,9am,58.51,56.39,2.1,39.9,0.0,False,Oakland/Metrop. Oakland Int.; 16 Dec 12Z,with balloon,False,,
 2026-12-16T17:04:14+00:00,seattle,2026-12-16,9am,44.52,45.37,1.63,94.7,8.63,True,Quillayute; Wa. 16 Dec 12Z,with balloon,False,11,
 2026-12-16T17:05:20+00:00,mexico-city,2026-12-16,11am,23.71,23.88,0.87,75.7,0.0,True,no balloon,no-balloon backup,False,11,
+2026-12-16T19:02:19+00:00,los-angeles,2026-12-16,11am,74.45,75.47,1.97,17.7,0.0,False,San Diego/Miramar; Nas; Ca. 16 Dec 12Z,with balloon,False,,
+2026-12-16T19:02:19+00:00,san-francisco,2026-12-16,11am,58.51,56.39,2.1,39.9,0.0,False,Oakland/Metrop. Oakland Int.; 16 Dec 12Z,with balloon,False,,
+2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,44.52,45.37,1.63,94.7,8.63,True,Quillayute; Wa. 16 Dec 12Z,with balloon,False,11,"48-49°F: model 9%, price 1c, gap 7 pts (price outside 10-30c)"
