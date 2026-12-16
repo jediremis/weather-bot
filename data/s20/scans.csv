@@ -21,3 +21,9 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-16T06:03:37+00:00,ankara,2026-12-16,9am,2.26,2.61,1.02,34.6,0.02,False,no balloon,no-balloon backup,False,
 2026-12-16T07:03:20+00:00,helsinki,2026-12-16,9am,3.53,3.94,0.89,99.8,0.43,True,no balloon,no-balloon backup,False,11
 2026-12-16T07:03:58+00:00,cape-town,2026-12-16,9am,30.33,30.07,1.17,3.0,0.0,False,Cape Town Intnl. Airport 16 Dec 00Z,with balloon,False,
+2026-12-16T08:03:20+00:00,paris,2026-12-16,9am,10.49,11.02,0.94,69.2,0.0,True,no balloon,no-balloon backup,False,11
+2026-12-16T08:04:37+00:00,munich,2026-12-16,9am,5.49,4.07,1.45,41.7,0.0,False,Oberschleia Heim (Aerology) 16 Dec 00Z,with balloon,False,
+2026-12-16T08:04:37+00:00,jeddah,2026-12-16,11am,26.41,27.07,0.78,80.2,0.0,True,King Abdulaziz Airport 16 Dec 00Z,with balloon,False,11
+2026-12-16T08:05:19+00:00,ankara,2026-12-16,11am,2.26,2.61,1.02,34.6,0.02,False,no balloon,no-balloon backup,False,
+2026-12-16T08:05:38+00:00,madrid,2026-12-16,9am,10.31,10.93,0.99,27.7,0.0,False,no balloon,no-balloon backup,False,
+2026-12-16T08:05:47+00:00,milan,2026-12-16,9am,8.04,9.21,0.98,60.4,0.0,True,Novara/Cameri 16 Dec 00Z,with balloon,False,11
