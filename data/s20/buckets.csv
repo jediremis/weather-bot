@@ -54,3 +54,47 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-16T15:03:14+00:00,mexico-city,2026-12-16,9am,24°C,forecast,,0.4314,,no price,False
 2026-12-16T15:03:14+00:00,mexico-city,2026-12-16,9am,25°C,warmer,,0.2066,,no price,False
 2026-12-16T15:03:14+00:00,mexico-city,2026-12-16,9am,26°C or higher,warmer,,0.0311,,no price,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,47°F or below,colder,,0.0,,colder bucket,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,48-49°F,colder,,0.0,,colder bucket,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,50-51°F,colder,,0.0001,,colder bucket,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,52-53°F,colder,,0.0036,,colder bucket,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,54-55°F,colder,,0.0528,,colder bucket,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,56-57°F,forecast,,0.2541,,no price,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,58-59°F,warmer,,0.414,,no price,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,60-61°F,warmer,,0.2296,,no price,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,62-63°F,warmer,,0.043,,no price,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,64-65°F,warmer,,0.0027,,no price,False
+2026-12-16T16:02:20+00:00,nyc,2026-12-16,11am,66°F or higher,warmer,,0.0001,,no price,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,61°F or below,colder,,0.0,,colder bucket,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,62-63°F,colder,,0.0,,colder bucket,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,64-65°F,colder,,0.0,,colder bucket,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,66-67°F,colder,,0.0001,,colder bucket,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,68-69°F,colder,,0.013,,colder bucket,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,70-71°F,forecast,,0.2207,,no price,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,72-73°F,warmer,,0.5457,,no price,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,74-75°F,warmer,,0.2088,,no price,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,76-77°F,warmer,,0.0116,,no price,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,78-79°F,warmer,,0.0001,,no price,False
+2026-12-16T16:03:26+00:00,miami,2026-12-16,11am,80°F or higher,warmer,,0.0,,no price,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,-4°C or below,colder,,0.0,,colder bucket,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,-3°C,colder,,0.0,,colder bucket,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,-2°C,colder,,0.0,,colder bucket,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,-1°C,colder,,0.0019,,colder bucket,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,0°C,colder,,0.037,,colder bucket,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,1°C,colder,,0.2254,,colder bucket,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,2°C,forecast,,0.4283,,no price,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,3°C,warmer,,0.2566,,no price,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,4°C,warmer,,0.0481,,no price,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,5°C,warmer,,0.0028,,no price,False
+2026-12-16T16:04:33+00:00,toronto,2026-12-16,11am,6°C or higher,warmer,,0.0,,no price,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,29°C or below,colder,,0.0001,,colder bucket,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,30°C,colder,,0.0033,,colder bucket,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,31°C,colder,,0.0377,,colder bucket,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,32°C,colder,,0.1794,,colder bucket,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,33°C,forecast,,0.3576,,no price,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,34°C,warmer,,0.2998,,no price,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,35°C,warmer,,0.1056,,no price,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,36°C,warmer,,0.0155,,no price,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,37°C,warmer,,0.0009,,no price,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,38°C,warmer,,0.0,,no price,False
+2026-12-16T16:05:39+00:00,panama-city,2026-12-16,11am,39°C or higher,warmer,,0.0,,no price,False
