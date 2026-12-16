@@ -17,3 +17,5 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-15T19:02:30+00:00,seattle,2026-12-15,11am,47.79,48.8,1.55,24.5,0.02,False,no balloon,no-balloon backup,False,
 2026-12-15T20:02:47+00:00,wellington,2026-12-16,9am,19.84,21.18,0.8,20.6,0.0,False,Paraparaumu Aerodrome 15 Dec 12Z,with balloon,False,
 2026-12-15T22:02:32+00:00,wellington,2026-12-16,11am,19.84,21.18,0.8,20.6,0.0,False,Paraparaumu Aerodrome 15 Dec 12Z,with balloon,False,
+2026-12-16T06:02:35+00:00,jeddah,2026-12-16,9am,26.41,27.07,0.78,80.2,0.0,True,King Abdulaziz Airport 16 Dec 00Z,with balloon,False,11
+2026-12-16T06:03:37+00:00,ankara,2026-12-16,9am,2.26,2.61,1.02,34.6,0.02,False,no balloon,no-balloon backup,False,
