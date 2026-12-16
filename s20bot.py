@@ -77,6 +77,51 @@ def fetch_sounding(wmo: str, when: datetime, verbose: bool = False):
 SB.fetch_sounding = fetch_sounding
 
 
+PRICE_LOG = []
+
+
+def yes_price(token: str, verbose: bool = False) -> float | None:
+    """YES price like the backtest (last point of the CLOB price history), with fallbacks."""
+    now = int(time.time())
+    tries = [
+        ("history 6h", f"{C.CLOB}/prices-history", {"market": token, "startTs": now - 6 * 3600, "endTs": now, "fidelity": 1}),
+        ("history 1d", f"{C.CLOB}/prices-history", {"market": token, "interval": "1d", "fidelity": 5}),
+        ("history max", f"{C.CLOB}/prices-history", {"market": token, "interval": "max", "fidelity": 60}),
+    ]
+    for name, url, params in tries:
+        try:
+            r = C.SESSION.get(url, params=params, timeout=20)
+            j = r.json() if r.headers.get("content-type", "").startswith("application/json") else {}
+            h = (j or {}).get("history") or []
+            if verbose:
+                log(f"   {name}: HTTP {r.status_code}, {len(h)} points, body {r.text[:150]!r}")
+            if h:
+                last = h[-1]
+                if now - int(last.get("t", now)) < 12 * 3600:
+                    return float(last["p"])
+        except Exception as exc:
+            if verbose:
+                log(f"   {name}: {type(exc).__name__} {exc}")
+    for name, url, params in (("last trade", f"{C.CLOB}/last-trade-price", {"token_id": token}),
+                              ("midpoint", f"{C.CLOB}/midpoint", {"token_id": token})):
+        try:
+            r = C.SESSION.get(url, params=params, timeout=20)
+            j = r.json()
+            if verbose:
+                log(f"   {name}: HTTP {r.status_code}, body {r.text[:150]!r}")
+            v = j.get("price") if name == "last trade" else j.get("mid")
+            if v not in (None, "", "0"):
+                PRICE_LOG.append(name)
+                return float(v)
+        except Exception as exc:
+            if verbose:
+                log(f"   {name}: {type(exc).__name__} {exc}")
+    return None
+
+
+SB.yes_price = yes_price
+
+
 def parse_sounding(txt: str):
     """Wyoming TEXT:LIST table -> levels. Columns are found by name; wind speed is converted
     to m/s only when the header says knots (SKNT). The new Wyoming service already gives m/s."""
@@ -481,6 +526,17 @@ def selftest():
     log(f"SELFTEST done: {today_ok}/{len(MODELS)} cities built today; per city (big diffs, missing): {worst}")
 
 
+def pricetest():
+    for city in ("london", "nyc"):
+        m = MODELS[city]
+        day = datetime.now(ZoneInfo(m["tz"])).date()
+        mk = SB.market(m, day)
+        log(f"PRICETEST {city} {day}: {len(mk)} buckets")
+        for b in mk[:3]:
+            log(f" bucket {b['bucket']} token {b['yes_token'][:12]}...")
+            log(f"  -> price {yes_price(b['yes_token'], verbose=True)}")
+
+
 def balloontest():
     """Print the raw Wyoming text layout for a few stations (to check the column parser)."""
     for wmo, when in (("10868", datetime(2026, 11, 29, 0, tzinfo=timezone.utc)), ("68816", datetime(2026, 11, 30, 0, tzinfo=timezone.utc)),
@@ -516,6 +572,7 @@ def main():
     ap.add_argument("--test-notify", action="store_true")
     ap.add_argument("--summary", action="store_true")
     ap.add_argument("--balloontest", action="store_true")
+    ap.add_argument("--pricetest", action="store_true")
     a = ap.parse_args()
     if a.test_notify:
         return notify("Strategy 20 bot", "Test message - it works.")
@@ -523,6 +580,8 @@ def main():
         return selftest()
     if a.balloontest:
         return balloontest()
+    if a.pricetest:
+        return pricetest()
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     if a.summary:
         summary(state, force=True)
