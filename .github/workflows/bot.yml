@@ -27,6 +27,8 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # always the newest data, not the commit from when the run was queued
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -47,5 +49,8 @@ jobs:
           git config user.email "weather-bot@users.noreply.github.com"
           git add data/s20 || true
           git diff --cached --quiet || git commit -m "s20 $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase -q || true
-          git push -q || true
+          for i in 1 2 3; do
+            git pull --rebase -q -X theirs || { git rebase --abort; git pull --no-rebase -q -X ours --no-edit; }
+            git push -q && break
+            sleep 5
+          done
