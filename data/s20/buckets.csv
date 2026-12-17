@@ -340,3 +340,25 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-17T17:03:40+00:00,seattle,2026-12-17,9am,54-55°F,warmer,0.004,0.0061,-0.0086,price outside 10-30c,False
 2026-12-17T17:03:40+00:00,seattle,2026-12-17,9am,56-57°F,warmer,0.001,0.0001,-0.011,price outside 10-30c,False
 2026-12-17T17:03:40+00:00,seattle,2026-12-17,9am,58°F or higher,warmer,,0.0,,no price,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,13°C or below,colder,,0.0,,colder bucket,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,14°C,colder,,0.0,,colder bucket,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,15°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,16°C,colder,0.001,0.0021,-0.009,colder bucket,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,17°C,colder,0.003,0.0731,0.06,colder bucket,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,18°C,forecast,0.04,0.421,0.3687,price outside 10-30c,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,19°C,warmer,0.555,0.4258,-0.1515,price outside 10-30c,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,20°C,warmer,0.33,0.0757,-0.2755,price outside 10-30c,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,21°C,warmer,0.067,0.0022,-0.0778,price outside 10-30c,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,22°C,warmer,0.011,0.0,-0.0225,price outside 10-30c,False
+2026-12-17T20:03:05+00:00,wellington,2026-12-18,9am,23°C or higher,warmer,0.004,0.0,-0.0147,price outside 10-30c,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,39°F or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,40-41°F,colder,,0.0,,colder bucket,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,42-43°F,colder,,0.0,,colder bucket,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,44-45°F,colder,,0.0023,,colder bucket,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,46-47°F,colder,0.032,0.0654,0.0213,colder bucket,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,48-49°F,forecast,0.56,0.3683,-0.2139,price outside 10-30c,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,50-51°F,warmer,0.36,0.4431,0.0615,price outside 10-30c,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,52-53°F,warmer,0.033,0.1146,0.0696,price outside 10-30c,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,54-55°F,warmer,0.003,0.0061,-0.0075,price outside 10-30c,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,56-57°F,warmer,0.001,0.0001,-0.011,price outside 10-30c,False
+2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,58°F or higher,warmer,,0.0,,no price,False
