@@ -66,3 +66,7 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-17T09:02:48+00:00,london,2026-12-17,9am,10.14,10.4,0.83,36.6,0.08,False,Herstmonceux 17 Dec 00Z,with balloon,False,,
 2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,4.47,4.72,0.89,99.8,3.33,True,Jokioinen Observatory 17 Dec 00Z,with balloon,False,11,"5°C: model 41%, price 1c, gap 39 pts (price outside 10-30c)"
 2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,24.71,24.5,0.91,97.0,0.0,True,Cape Town Intnl. Airport 17 Dec 00Z,with balloon,False,11,"26°C: model 12%, price 16c, gap -6 pts (gap too small)"
+2026-12-17T10:02:32+00:00,paris,2026-12-17,11am,10.41,11.15,0.83,99.7,0.03,True,Trappes 17 Dec 00Z,with balloon,False,11,"12°C: model 28%, price 10c, gap 17 pts (SIGNAL)"
+2026-12-17T10:02:54+00:00,munich,2026-12-17,11am,6.44,6.09,1.22,94.6,0.0,True,Oberschleia Heim (Aerology) 17 Dec 00Z,with balloon,False,11,"7°C: model 24%, price 28c, gap -5 pts (gap too small)"
+2026-12-17T10:02:56+00:00,madrid,2026-12-17,11am,10.39,11.01,0.99,68.2,0.92,True,no balloon,no-balloon backup,False,11,"10°C: model 24%, price 10c, gap 12 pts (gap too small)"
+2026-12-17T10:02:58+00:00,milan,2026-12-17,11am,6.14,7.58,1.07,100.0,2.16,True,Novara/Cameri 17 Dec 00Z,with balloon,False,11,"8°C: model 33%, price 14c, gap 18 pts (SIGNAL)"
