@@ -131,3 +131,14 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,50-51°F,warmer,0.012,0.0054,-0.0177,price outside 10-30c,False
 2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,52-53°F,warmer,0.001,0.0001,-0.0115,price outside 10-30c,False
 2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,54°F or higher,warmer,0.002,0.0,-0.0126,price outside 10-30c,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,21°C or below,colder,,0.0,,colder bucket,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,22°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,23°C,colder,0.001,0.0004,-0.0107,colder bucket,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,24°C,colder,0.007,0.0208,0.0024,colder bucket,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,25°C,forecast,0.105,0.2268,0.1067,gap too small,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,26°C,warmer,0.605,0.5004,-0.1265,price outside 10-30c,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,27°C,warmer,0.275,0.23,-0.0652,gap too small,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,28°C,warmer,0.019,0.0214,-0.0091,price outside 10-30c,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,29°C,warmer,0.003,0.0004,-0.0127,price outside 10-30c,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,30°C,warmer,0.003,0.0,-0.0136,price outside 10-30c,False
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,31°C or higher,warmer,,0.0,,no price,False

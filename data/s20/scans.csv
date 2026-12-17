@@ -53,3 +53,5 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-16T19:02:19+00:00,seattle,2026-12-16,11am,44.52,45.37,1.63,94.7,8.63,True,Quillayute; Wa. 16 Dec 12Z,with balloon,False,11,"48-49°F: model 9%, price 1c, gap 7 pts (price outside 10-30c)"
 2026-12-16T20:02:43+00:00,wellington,2026-12-17,9am,19.34,20.22,0.91,57.4,0.03,False,Paraparaumu Aerodrome 16 Dec 12Z,with balloon,False,,
 2026-12-16T22:02:32+00:00,wellington,2026-12-17,11am,19.34,20.22,0.91,57.4,0.03,False,Paraparaumu Aerodrome 16 Dec 12Z,with balloon,False,,
+2026-12-17T06:02:34+00:00,jeddah,2026-12-17,9am,25.29,26.0,0.74,83.7,0.0,True,King Abdulaziz Airport 17 Dec 00Z,with balloon,False,11,"25°C: model 23%, price 10c, gap 11 pts (gap too small)"
+2026-12-17T06:02:57+00:00,ankara,2026-12-17,9am,2.13,2.46,1.07,8.6,0.0,False,no balloon,no-balloon backup,False,,
