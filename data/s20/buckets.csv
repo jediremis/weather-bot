@@ -219,3 +219,25 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-17T08:03:18+00:00,milan,2026-12-17,9am,9°C,warmer,0.03,0.1589,0.1169,price outside 10-30c,False
 2026-12-17T08:03:18+00:00,milan,2026-12-17,9am,10°C,warmer,0.007,0.0336,0.0158,price outside 10-30c,False
 2026-12-17T08:03:18+00:00,milan,2026-12-17,9am,11°C or higher,warmer,0.003,0.0033,-0.0104,price outside 10-30c,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,0°C or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,1°C,colder,0.001,0.0002,-0.0109,colder bucket,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,2°C,colder,0.001,0.0063,-0.0047,colder bucket,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,3°C,colder,0.98,0.0795,-0.911,colder bucket,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,4°C,forecast,0.023,0.3163,0.2817,price outside 10-30c,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,5°C,warmer,0.007,0.4058,0.388,price outside 10-30c,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,6°C,warmer,0.001,0.1685,0.1575,price outside 10-30c,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,7°C,warmer,0.001,0.0224,0.0114,price outside 10-30c,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,8°C,warmer,0.001,0.0009,-0.0101,price outside 10-30c,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,9°C,warmer,0.001,0.0,-0.011,price outside 10-30c,False
+2026-12-17T09:02:48+00:00,helsinki,2026-12-17,11am,10°C or higher,warmer,0.001,0.0,-0.011,price outside 10-30c,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,18°C or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,19°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,20°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,21°C,colder,0.001,0.0005,-0.0105,colder bucket,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,22°C,colder,0.001,0.0136,0.0026,colder bucket,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,23°C,colder,0.001,0.1221,0.1111,colder bucket,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,24°C,colder,0.45,0.3633,-0.1091,colder bucket,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,25°C,forecast,0.395,0.3637,-0.0533,price outside 10-30c,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,26°C,warmer,0.165,0.1225,-0.0597,gap too small,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,27°C,warmer,0.054,0.0137,-0.0538,price outside 10-30c,False
+2026-12-17T09:02:50+00:00,cape-town,2026-12-17,11am,28°C or higher,warmer,0.003,0.0005,-0.0126,price outside 10-30c,False
