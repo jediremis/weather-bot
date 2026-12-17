@@ -297,7 +297,8 @@ def check_city(city: str, day: date, check: str, state: dict, test: bool = False
             lim1, lim2 = min(round(yp + 0.01, 3), mx), min(round(yp + 0.02, 3), mx)
             sig = dict(row, bucket=b["bucket"], position=pos, price=round(yp, 3), model_p=round(p, 4), gap=round(gap, 4),
                        buy_1c=lim1, buy_2c=lim2, max_price=mx, avail_1c=dollars_at(asks, lim1), avail_2c=dollars_at(asks, lim2),
-                       avail_max=dollars_at(asks, mx), yes_token=b["yes_token"], condition_id=b["condition_id"], slug=b["slug"],
+                       avail_max=dollars_at(asks, mx), best_ask=asks[0][0] if asks else "",
+                       best_ask_usd=round(asks[0][0] * asks[0][1], 2) if asks else "", yes_token=b["yes_token"], condition_id=b["condition_id"], slug=b["slug"],
                        icao_in_rules=b["icao_in_rules"], settled="", won="", pnl="", fill_10min="", fill_2c_hour="")
             signals.append(sig)
             if not test:
@@ -317,6 +318,7 @@ def check_city(city: str, day: date, check: str, state: dict, test: bool = False
     send = notify if not test else (lambda t, b: log(f"DRYRUN {t} | {b}"))
     for s in signals:
         c = lambda v: f"{v * 100:.1f}c" if v < 0.1 else f"{v * 100:.0f}c" if abs(v * 100 - round(v * 100)) < 0.05 else f"{v * 100:.1f}c"
+        seller = "" if s["best_ask"] == "" else f"; cheapest seller now {c(s['best_ask'])} (${s['best_ask_usd']:.0f})"
         send(f"{'[TEST] ' if test else ''}BUY YES - {m['name']} {s['bucket']} ({day:%d %b}, {check} check)",
                f"Signal price {c(s['price'])}.\n"
                f"1) Buy now at {c(s['buy_1c'])} (+1c), cancel what does not fill; retry {c(s['buy_1c'])} every minute for 10 min.\n"
@@ -324,7 +326,8 @@ def check_city(city: str, day: date, check: str, state: dict, test: bool = False
                f"Model {s['model_p']:.0%} vs market {s['price']:.0%} (gap {s['gap'] * 100:.0f} pts). "
                f"Forecast {dm['mu']:.1f}{unit}, model centre {dm['centre']:.1f}{unit}. "
                f"Wet day: cloud {dm['cloud']:.0f}%, rain {dm['rain']:.1f} mm. Balloon: {dm['balloon']}.\n"
-               f"Order book now: ${s['avail_1c']:.0f} at <= {c(s['buy_1c'])}, ${s['avail_2c']:.0f} at <= {c(s['buy_2c'])}."
+               f"Order book now: ${s['avail_1c']:.0f} at <= {c(s['buy_1c'])}, ${s['avail_2c']:.0f} at <= {c(s['buy_2c'])}"
+               f"{seller}."
                f"{'' if s['icao_in_rules'] else ' CHECK THE STATION IN THE RULES!'}")
     log(f"{city} {day} {check}: wet={dm['wet']} (cloud {dm['cloud']}%, rain {dm['rain']}mm) "
         f"fc {dm['mu']:.1f} centre {dm['centre']:.1f} sd {dm['spread']:.2f} {dm['balloon']} -> {len(signals)} signal(s)")
