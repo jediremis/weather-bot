@@ -571,3 +571,25 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-18T16:02:28+00:00,toronto,2026-12-18,11am,5°C,warmer,0.095,0.1633,0.0536,price outside 10-30c,False
 2026-12-18T16:02:28+00:00,toronto,2026-12-18,11am,6°C,warmer,0.002,0.0189,0.0068,price outside 10-30c,False
 2026-12-18T16:02:28+00:00,toronto,2026-12-18,11am,7°C or higher,warmer,0.001,0.0006,-0.0104,price outside 10-30c,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,49°F or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,50-51°F,colder,0.003,0.0,-0.0131,colder bucket,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,52-53°F,colder,0.003,0.0,-0.0131,colder bucket,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,54-55°F,colder,0.016,0.0016,-0.0257,colder bucket,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,56-57°F,colder,0.135,0.0306,-0.1206,colder bucket,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,58-59°F,colder,0.325,0.1931,-0.153,colder bucket,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,60-61°F,forecast,0.34,0.4078,0.0465,price outside 10-30c,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,62-63°F,warmer,0.118,0.2911,0.157,gap too small,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,64-65°F,warmer,0.018,0.0699,0.04,price outside 10-30c,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,66-67°F,warmer,0.003,0.0056,-0.0081,price outside 10-30c,False
+2026-12-18T17:02:48+00:00,san-francisco,2026-12-18,9am,68°F or higher,warmer,0.003,0.0001,-0.013,price outside 10-30c,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,39°F or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,40-41°F,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,42-43°F,colder,0.001,0.0,-0.0115,colder bucket,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,44-45°F,colder,0.001,0.002,-0.009,colder bucket,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,46-47°F,colder,0.001,0.0548,0.0438,colder bucket,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,48-49°F,forecast,0.76,0.3311,-0.4478,price outside 10-30c,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,50-51°F,warmer,0.21,0.4565,0.2279,SIGNAL,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,52-53°F,warmer,0.006,0.1452,0.1284,price outside 10-30c,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,54-55°F,warmer,0.001,0.0103,-0.0007,price outside 10-30c,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,56-57°F,warmer,0.001,0.0002,-0.0114,price outside 10-30c,False
+2026-12-18T17:02:56+00:00,seattle,2026-12-18,9am,58°F or higher,warmer,,0.0,,no price,False
