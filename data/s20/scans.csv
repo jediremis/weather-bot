@@ -102,3 +102,7 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-18T09:02:25+00:00,london,2026-12-18,9am,10.7,11.29,0.84,52.7,0.5,True,Herstmonceux 18 Dec 00Z,with balloon,False,11,"12°C: model 33%, price 12c, gap 19 pts (SIGNAL)"
 2026-12-18T09:02:27+00:00,helsinki,2026-12-18,11am,1.77,2.1,0.84,84.2,0.06,True,no balloon,no-balloon backup,False,11,"3°C: model 27%, price 2c, gap 24 pts (price outside 10-30c)"
 2026-12-18T09:02:29+00:00,cape-town,2026-12-18,11am,23.51,23.6,0.77,99.1,0.0,True,no balloon,no-balloon backup,False,11,"24°C: model 43%, price 38c, gap 3 pts (price outside 10-30c)"
+2026-12-18T10:02:20+00:00,paris,2026-12-18,11am,9.81,10.55,0.78,99.0,0.3,True,Trappes 18 Dec 00Z,with balloon,False,11,"12°C: model 11%, price 14c, gap -4 pts (gap too small)"
+2026-12-18T10:02:22+00:00,munich,2026-12-18,11am,5.4,4.91,1.23,82.7,0.0,True,Oberschleia Heim (Aerology) 18 Dec 00Z,with balloon,False,11,"5°C: model 32%, price 16c, gap 14 pts (gap too small)"
+2026-12-18T10:02:24+00:00,madrid,2026-12-18,11am,10.43,11.04,0.92,98.9,2.13,True,no balloon,no-balloon backup,False,11,"10°C: model 23%, price 14c, gap 7 pts (gap too small)"
+2026-12-18T10:02:26+00:00,milan,2026-12-18,11am,6.31,7.3,1.01,100.0,11.82,True,Novara/Cameri 18 Dec 00Z,with balloon,False,11,"8°C: model 30%, price 8c, gap 22 pts (already bought)"
