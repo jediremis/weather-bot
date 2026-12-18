@@ -93,3 +93,9 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-18T06:02:42+00:00,ankara,2026-12-18,9am,3.66,4.1,1.16,0.2,0.0,False,no balloon,no-balloon backup,False,,
 2026-12-18T07:04:22+00:00,helsinki,2026-12-18,9am,1.77,2.1,0.84,84.2,0.06,True,no balloon,no-balloon backup,False,11,"3°C: model 27%, price 4c, gap 22 pts (price outside 10-30c)"
 2026-12-18T07:05:54+00:00,cape-town,2026-12-18,9am,23.51,23.6,0.77,99.1,0.0,True,no balloon,no-balloon backup,False,11,"30°C or higher: model 0%, price 0c, gap -1 pts (price outside 10-30c)"
+2026-12-18T08:02:36+00:00,paris,2026-12-18,9am,9.81,10.55,0.78,99.0,0.3,True,Trappes 18 Dec 00Z,with balloon,False,11,"10°C: model 38%, price 16c, gap 21 pts (SIGNAL)"
+2026-12-18T08:02:52+00:00,munich,2026-12-18,9am,5.4,4.91,1.23,82.7,0.0,True,Oberschleia Heim (Aerology) 18 Dec 00Z,with balloon,False,11,"5°C: model 32%, price 21c, gap 9 pts (gap too small)"
+2026-12-18T08:02:56+00:00,jeddah,2026-12-18,11am,27.54,29.07,0.82,4.3,0.0,False,King Abdulaziz Airport 18 Dec 00Z,with balloon,False,,
+2026-12-18T08:02:56+00:00,ankara,2026-12-18,11am,3.66,4.1,1.16,0.2,0.0,False,no balloon,no-balloon backup,False,,
+2026-12-18T08:03:09+00:00,madrid,2026-12-18,9am,10.43,11.04,0.92,98.9,2.13,True,no balloon,no-balloon backup,False,11,"12°C: model 25%, price 20c, gap 3 pts (gap too small)"
+2026-12-18T08:03:20+00:00,milan,2026-12-18,9am,6.31,7.3,1.01,100.0,11.82,True,Novara/Cameri 18 Dec 00Z,with balloon,False,11,"8°C: model 30%, price 10c, gap 19 pts (SIGNAL)"
