@@ -89,3 +89,5 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-17T20:03:08+00:00,san-francisco,2026-12-17,11am,58.02,56.93,1.95,40.4,0.0,False,Oakland/Metrop. Oakland Int.; 17 Dec 12Z,with balloon,False,,
 2026-12-17T20:03:08+00:00,seattle,2026-12-17,11am,48.74,49.74,1.5,99.9,3.08,True,Quillayute; Wa. 17 Dec 12Z,with balloon,False,11,"52-53°F: model 11%, price 3c, gap 7 pts (price outside 10-30c)"
 2026-12-17T22:02:17+00:00,wellington,2026-12-18,11am,17.63,18.51,0.7,67.0,0.0,True,Paraparaumu Aerodrome 17 Dec 12Z,with balloon,False,11,"21°C: model 0%, price 20c, gap -21 pts (gap too small)"
+2026-12-18T06:02:35+00:00,jeddah,2026-12-18,9am,27.54,29.07,0.82,4.3,0.0,False,King Abdulaziz Airport 18 Dec 00Z,with balloon,False,,
+2026-12-18T06:02:42+00:00,ankara,2026-12-18,9am,3.66,4.1,1.16,0.2,0.0,False,no balloon,no-balloon backup,False,,
