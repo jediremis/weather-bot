@@ -147,3 +147,7 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-19T14:02:57+00:00,miami,2026-12-19,9am,70.85,73.06,1.3,90.1,-0.03,True,Miami; Fl (72202-0) 19 Dec 00Z,with balloon,False,11,"74°F to 75°F: model 34%, price 1c, gap 32 pts (price outside 10-30c)"
 2026-12-19T14:03:08+00:00,toronto,2026-12-19,9am,-0.29,0.73,0.87,94.5,0.03,True,Buffalo/Greater Buffalo Int.; 19 Dec 00Z,with balloon,False,11,"2°C: model 17%, price 4c, gap 12 pts (price outside 10-30c)"
 2026-12-19T14:03:21+00:00,panama-city,2026-12-19,9am,31.69,32.18,1.02,65.3,0.07,True,no balloon,no-balloon backup,False,11,"33°C: model 28%, price 26c, gap 0 pts (gap too small)"
+2026-12-19T16:02:21+00:00,nyc,2026-12-19,11am,40.1,42.18,1.77,86.7,0.0,True,Upton; Ny. 19 Dec 00Z,with balloon,False,11,"42°F to 43°F: model 42%, price 24c, gap 17 pts (SIGNAL)"
+2026-12-19T16:02:25+00:00,miami,2026-12-19,11am,70.85,73.06,1.3,90.1,-0.03,True,Miami; Fl (72202-0) 19 Dec 00Z,with balloon,False,11,"72°F to 73°F: model 52%, price 25c, gap 25 pts (SIGNAL)"
+2026-12-19T16:02:29+00:00,toronto,2026-12-19,11am,-0.29,0.73,0.87,94.5,0.03,True,Buffalo/Greater Buffalo Int.; 19 Dec 00Z,with balloon,False,11,"1°C: model 42%, price 24c, gap 16 pts (gap too small)"
+2026-12-19T16:02:31+00:00,panama-city,2026-12-19,11am,31.69,32.18,1.02,65.3,0.07,True,no balloon,no-balloon backup,False,11,"34°C: model 9%, price 2c, gap 6 pts (price outside 10-30c)"
