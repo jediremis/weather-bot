@@ -714,3 +714,47 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-19T09:03:09+00:00,helsinki,2026-12-19,11am,4°C,warmer,0.002,0.1227,0.1101,price outside 10-30c,False
 2026-12-19T09:03:09+00:00,helsinki,2026-12-19,11am,5°C,warmer,0.001,0.0073,-0.0038,price outside 10-30c,False
 2026-12-19T09:03:09+00:00,helsinki,2026-12-19,11am,6°C or higher,warmer,0.001,0.0001,-0.0109,price outside 10-30c,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,5°C or below,colder,,0.0,,colder bucket,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,6°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,7°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,8°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,9°C,colder,0.001,0.0013,-0.0097,colder bucket,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,10°C,colder,0.001,0.0324,0.0214,colder bucket,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,11°C,forecast,0.001,0.2216,0.2106,price outside 10-30c,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,12°C,warmer,0.76,0.4407,-0.3382,price outside 10-30c,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,13°C,warmer,0.225,0.2579,0.0139,gap too small,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,14°C,warmer,0.012,0.044,0.0209,price outside 10-30c,False
+2026-12-19T10:02:22+00:00,paris,2026-12-19,11am,15°C or higher,warmer,0.003,0.0022,-0.011,price outside 10-30c,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,2°C or below,colder,0.337,0.042,-0.3158,colder bucket,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,3°C,colder,0.283,0.1267,-0.1772,colder bucket,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,4°C,colder,0.215,0.2555,0.0218,colder bucket,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,5°C,forecast,0.13,0.2938,0.1478,gap too small,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,6°C,warmer,0.038,0.1927,0.1424,price outside 10-30c,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,7°C,warmer,0.003,0.072,0.0589,price outside 10-30c,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,8°C,warmer,0.003,0.0153,0.0022,price outside 10-30c,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,9°C,warmer,0.003,0.0018,-0.0113,price outside 10-30c,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,10°C,warmer,0.002,0.0001,-0.0125,price outside 10-30c,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,11°C,warmer,0.001,0.0,-0.0115,price outside 10-30c,False
+2026-12-19T10:02:25+00:00,munich,2026-12-19,11am,12°C or higher,warmer,,0.0,,no price,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,7°C or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,8°C,colder,,0.0,,colder bucket,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,9°C,colder,0.001,0.0001,-0.0109,colder bucket,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,10°C,colder,0.001,0.0028,-0.0082,colder bucket,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,11°C,colder,0.001,0.0353,0.0243,colder bucket,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,12°C,colder,0.015,0.1778,0.1516,colder bucket,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,13°C,forecast,0.13,0.3633,0.2173,SIGNAL,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,14°C,warmer,0.72,0.3028,-0.437,price outside 10-30c,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,15°C,warmer,0.14,0.1028,-0.0535,gap too small,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,16°C,warmer,0.007,0.0141,-0.0042,price outside 10-30c,False
+2026-12-19T10:02:29+00:00,madrid,2026-12-19,11am,17°C or higher,warmer,0.002,0.0008,-0.0118,price outside 10-30c,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,2°C or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,3°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,4°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,5°C,colder,0.001,0.0002,-0.0108,colder bucket,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,6°C,colder,0.02,0.0062,-0.0252,colder bucket,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,7°C,colder,0.32,0.065,-0.2761,colder bucket,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,8°C,forecast,0.59,0.2573,-0.3547,price outside 10-30c,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,9°C,warmer,0.13,0.3898,0.2438,already bought,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,10°C,warmer,0.011,0.2267,0.2041,price outside 10-30c,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,11°C,warmer,0.003,0.0504,0.0373,price outside 10-30c,False
+2026-12-19T10:02:32+00:00,milan,2026-12-19,11am,12°C or higher,warmer,0.001,0.0044,-0.0072,price outside 10-30c,False
