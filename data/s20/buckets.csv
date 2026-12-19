@@ -615,3 +615,14 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-18T20:12:31+00:00,seattle,2026-12-18,11am,54-55°F,warmer,0.001,0.0103,-0.0007,price outside 10-30c,False
 2026-12-18T20:12:31+00:00,seattle,2026-12-18,11am,56-57°F,warmer,0.001,0.0002,-0.0114,price outside 10-30c,False
 2026-12-18T20:12:31+00:00,seattle,2026-12-18,11am,58°F or higher,warmer,,0.0,,no price,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,-2°C or below,colder,0.003,0.0,-0.0131,colder bucket,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,-1°C,colder,0.003,0.0,-0.0131,colder bucket,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,0°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,1°C,colder,0.005,0.0002,-0.0156,colder bucket,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,2°C,colder,0.041,0.0029,-0.05,colder bucket,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,3°C,colder,0.125,0.0244,-0.1164,colder bucket,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,4°C,colder,0.255,0.1084,-0.1663,colder bucket,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,5°C,forecast,0.295,0.2542,-0.0614,gap too small,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,6°C,warmer,0.17,0.3155,0.1281,gap too small,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,7°C,warmer,0.083,0.2075,0.1103,price outside 10-30c,False
+2026-12-19T06:02:45+00:00,ankara,2026-12-19,9am,8°C or higher,warmer,0.04,0.0869,0.035,price outside 10-30c,False
