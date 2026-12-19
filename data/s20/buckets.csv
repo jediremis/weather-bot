@@ -901,3 +901,14 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-19T19:02:27+00:00,seattle,2026-12-19,11am,50°F to 51°F,warmer,0.02,0.0033,-0.0282,price outside 10-30c,False
 2026-12-19T19:02:27+00:00,seattle,2026-12-19,11am,52°F to 53°F,warmer,0.004,0.0001,-0.0152,price outside 10-30c,False
 2026-12-19T19:02:27+00:00,seattle,2026-12-19,11am,54°F or higher,warmer,0.001,0.0,-0.0115,price outside 10-30c,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,14°C or below,colder,,0.0,,colder bucket,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,15°C,colder,,0.0,,colder bucket,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,16°C,colder,0.001,0.0005,-0.0105,colder bucket,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,17°C,colder,0.001,0.0209,0.0099,colder bucket,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,18°C,forecast,0.239,0.2015,-0.0568,gap too small,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,19°C,warmer,0.45,0.469,-0.0035,price outside 10-30c,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,20°C,warmer,0.23,0.2693,0.0202,gap too small,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,21°C,warmer,0.095,0.0376,-0.0721,price outside 10-30c,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,22°C,warmer,0.017,0.0012,-0.0271,price outside 10-30c,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,23°C,warmer,0.003,0.0,-0.0136,price outside 10-30c,False
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,24°C or higher,warmer,0.002,0.0,-0.0126,price outside 10-30c,False

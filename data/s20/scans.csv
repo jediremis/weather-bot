@@ -159,3 +159,4 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-19T19:02:25+00:00,los-angeles,2026-12-19,11am,74.81,75.39,2.04,6.3,0.0,False,San Diego/Miramar; Nas; Ca. 19 Dec 12Z,with balloon,False,,
 2026-12-19T19:02:25+00:00,san-francisco,2026-12-19,11am,60.85,59.41,2.15,78.3,0.0,True,Oakland/Metrop. Oakland Int.; 19 Dec 12Z,with balloon,False,11,"62°F to 63°F: model 14%, price 10c, gap 2 pts (gap too small)"
 2026-12-19T19:02:27+00:00,seattle,2026-12-19,11am,43.65,44.85,1.71,99.7,1.21,True,Quillayute; Wa. 19 Dec 12Z,with balloon,False,11,"46°F to 47°F: model 29%, price 2c, gap 26 pts (price outside 10-30c)"
+2026-12-19T20:02:37+00:00,wellington,2026-12-20,9am,17.83,19.1,0.79,76.8,0.63,True,Paraparaumu Aerodrome 19 Dec 12Z,with balloon,False,11,"20°C: model 27%, price 23c, gap 2 pts (gap too small)"
