@@ -152,3 +152,7 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-19T16:02:29+00:00,toronto,2026-12-19,11am,-0.29,0.73,0.87,94.5,0.03,True,Buffalo/Greater Buffalo Int.; 19 Dec 00Z,with balloon,False,11,"1°C: model 42%, price 24c, gap 16 pts (gap too small)"
 2026-12-19T16:02:31+00:00,panama-city,2026-12-19,11am,31.69,32.18,1.02,65.3,0.07,True,no balloon,no-balloon backup,False,11,"34°C: model 9%, price 2c, gap 6 pts (price outside 10-30c)"
 2026-12-19T16:13:18+00:00,mexico-city,2026-12-19,9am,23.16,23.31,0.85,48.9,0.0,False,Aerop. Internacional Mexico; D 19 Dec 12Z,with balloon,False,,
+2026-12-19T17:02:29+00:00,los-angeles,2026-12-19,9am,74.81,75.39,2.04,6.3,0.0,False,San Diego/Miramar; Nas; Ca. 19 Dec 12Z,with balloon,False,,
+2026-12-19T17:03:04+00:00,san-francisco,2026-12-19,9am,60.85,59.41,2.15,78.3,0.0,True,Oakland/Metrop. Oakland Int.; 19 Dec 12Z,with balloon,False,11,"60°F to 61°F: model 32%, price 26c, gap 4 pts (gap too small)"
+2026-12-19T17:03:33+00:00,seattle,2026-12-19,9am,43.65,44.85,1.71,99.7,1.21,True,Quillayute; Wa. 19 Dec 12Z,with balloon,False,11,"46°F to 47°F: model 29%, price 1c, gap 27 pts (price outside 10-30c)"
+2026-12-19T17:03:37+00:00,mexico-city,2026-12-19,11am,23.16,23.31,0.85,48.9,0.0,False,Aerop. Internacional Mexico; D 19 Dec 12Z,with balloon,False,,

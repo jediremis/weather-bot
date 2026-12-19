@@ -923,6 +923,42 @@
    "cloud": 48.9,
    "rain": 0.0,
    "wet": false
+  },
+  "los-angeles:2026-12-19": {
+   "mu": 74.81428571428572,
+   "shift": 0.5771423139414378,
+   "spread": 2.035936064276803,
+   "centre": 75.39142802822715,
+   "fcb": 37,
+   "balloon": "San Diego/Miramar; Nas; Ca. 19 Dec 12Z",
+   "model": "with balloon",
+   "cloud": 6.3,
+   "rain": 0.0,
+   "wet": false
+  },
+  "san-francisco:2026-12-19": {
+   "mu": 60.85142857142858,
+   "shift": -1.444596428602139,
+   "spread": 2.153582866760999,
+   "centre": 59.40683214282644,
+   "fcb": 30,
+   "balloon": "Oakland/Metrop. Oakland Int.; 19 Dec 12Z",
+   "model": "with balloon",
+   "cloud": 78.3,
+   "rain": 0.0,
+   "wet": true
+  },
+  "seattle:2026-12-19": {
+   "mu": 43.64857142857144,
+   "shift": 1.2052667029852073,
+   "spread": 1.7108449763304219,
+   "centre": 44.85383813155664,
+   "fcb": 22,
+   "balloon": "Quillayute; Wa. 19 Dec 12Z",
+   "model": "with balloon",
+   "cloud": 99.7,
+   "rain": 1.21,
+   "wet": true
   }
  },
  "done": {
@@ -1074,7 +1110,11 @@
   "miami:2026-12-19:11am": "2026-12-19T16:02:29+00:00",
   "toronto:2026-12-19:11am": "2026-12-19T16:02:31+00:00",
   "panama-city:2026-12-19:11am": "2026-12-19T16:02:33+00:00",
-  "mexico-city:2026-12-19:9am": "2026-12-19T16:13:18+00:00"
+  "mexico-city:2026-12-19:9am": "2026-12-19T16:13:18+00:00",
+  "los-angeles:2026-12-19:9am": "2026-12-19T17:02:29+00:00",
+  "san-francisco:2026-12-19:9am": "2026-12-19T17:03:06+00:00",
+  "seattle:2026-12-19:9am": "2026-12-19T17:03:37+00:00",
+  "mexico-city:2026-12-19:11am": "2026-12-19T17:03:37+00:00"
  },
  "bought": {
   "paris:2026-12-17": [
