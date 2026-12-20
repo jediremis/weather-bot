@@ -184,3 +184,7 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-20T14:10:18+00:00,toronto,2026-12-20,9am,4.66,5.65,0.96,92.2,0.16,True,no balloon,no-balloon backup,False,11,"5°C: model 32%, price 10c, gap 21 pts (SIGNAL)"
 2026-12-20T14:10:38+00:00,panama-city,2026-12-20,9am,31.64,32.11,1.03,59.4,0.03,False,no balloon,no-balloon backup,False,,
 2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,22.43,22.55,0.88,75.0,0.0,True,Aerop. Internacional Mexico; D 20 Dec 12Z,with balloon,False,11,"24°C: model 13%, price 11c, gap 0 pts (gap too small)"
+2026-12-20T16:02:34+00:00,nyc,2026-12-20,11am,42.21,44.12,1.88,32.7,0.0,False,Upton; Ny. 20 Dec 00Z,with balloon,False,,
+2026-12-20T16:02:34+00:00,miami,2026-12-20,11am,70.24,70.42,1.37,84.4,0.0,True,Miami; Fl (72202-0) 20 Dec 00Z,with balloon,False,11,"70°F to 71°F: model 54%, price 23c, gap 28 pts (SIGNAL)"
+2026-12-20T16:02:37+00:00,toronto,2026-12-20,11am,4.66,5.65,0.96,92.2,0.16,True,no balloon,no-balloon backup,False,11,"5°C: model 32%, price 12c, gap 18 pts (already bought)"
+2026-12-20T16:02:39+00:00,panama-city,2026-12-20,11am,31.64,32.11,1.03,59.4,0.03,False,no balloon,no-balloon backup,False,,
