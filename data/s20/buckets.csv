@@ -1066,3 +1066,14 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-20T10:02:36+00:00,milan,2026-12-20,11am,11°C,warmer,0.003,0.1061,0.0925,price outside 10-30c,False
 2026-12-20T10:02:36+00:00,milan,2026-12-20,11am,12°C,warmer,0.003,0.0141,0.001,price outside 10-30c,False
 2026-12-20T10:02:36+00:00,milan,2026-12-20,11am,13°C or higher,warmer,0.001,0.0007,-0.0103,price outside 10-30c,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,3°C or below,colder,,0.0,,colder bucket,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,4°C,colder,,0.0,,colder bucket,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,5°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,6°C,colder,0.001,0.0019,-0.0091,colder bucket,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,7°C,colder,0.001,0.0382,0.0272,colder bucket,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,8°C,colder,0.001,0.2295,0.2185,colder bucket,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,9°C,forecast,0.989,0.4293,-0.5693,price outside 10-30c,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,10°C,warmer,0.009,0.2523,0.2329,price outside 10-30c,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,11°C,warmer,0.002,0.0462,0.0341,price outside 10-30c,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,12°C,warmer,0.001,0.0026,-0.0084,price outside 10-30c,False
+2026-12-20T11:02:26+00:00,london,2026-12-20,11am,13°C or higher,warmer,,0.0,,no price,False
