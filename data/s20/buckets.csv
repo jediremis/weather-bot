@@ -989,3 +989,36 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-20T08:04:03+00:00,milan,2026-12-20,9am,11°C,warmer,0.013,0.1061,0.082,price outside 10-30c,False
 2026-12-20T08:04:03+00:00,milan,2026-12-20,9am,12°C,warmer,0.004,0.0141,-0.0001,price outside 10-30c,False
 2026-12-20T08:04:03+00:00,milan,2026-12-20,9am,13°C or higher,warmer,0.003,0.0007,-0.0124,price outside 10-30c,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,3°C or below,colder,,0.0,,colder bucket,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,4°C,colder,,0.0,,colder bucket,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,5°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,6°C,colder,0.001,0.0019,-0.0091,colder bucket,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,7°C,colder,0.001,0.0382,0.0272,colder bucket,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,8°C,colder,0.001,0.2295,0.2185,colder bucket,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,9°C,forecast,0.989,0.4293,-0.5693,price outside 10-30c,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,10°C,warmer,0.013,0.2523,0.2287,price outside 10-30c,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,11°C,warmer,0.002,0.0462,0.0341,price outside 10-30c,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,12°C,warmer,0.001,0.0026,-0.0084,price outside 10-30c,False
+2026-12-20T09:02:34+00:00,london,2026-12-20,9am,13°C or higher,warmer,,0.0,,no price,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,-3°C or below,colder,,0.0,,colder bucket,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,-2°C,colder,,0.0,,colder bucket,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,-1°C,colder,,0.0,,colder bucket,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,0°C,colder,,0.0003,,colder bucket,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,1°C,colder,0.001,0.0147,0.0037,colder bucket,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,2°C,colder,0.001,0.1788,0.1677,colder bucket,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,3°C,forecast,0.715,0.4775,-0.2574,price outside 10-30c,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,4°C,warmer,0.295,0.2888,-0.0268,gap too small,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,5°C,warmer,0.002,0.0389,0.0263,price outside 10-30c,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,6°C,warmer,,0.0011,,no price,False
+2026-12-20T09:02:36+00:00,helsinki,2026-12-20,11am,7°C or higher,warmer,,0.0,,no price,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,19°C or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,20°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,21°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,22°C,colder,0.001,0.001,-0.01,colder bucket,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,23°C,colder,0.002,0.0174,0.0053,colder bucket,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,24°C,colder,0.005,0.1201,0.1044,colder bucket,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,25°C,colder,0.325,0.3275,-0.0187,colder bucket,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,26°C,forecast,0.485,0.3543,-0.1532,price outside 10-30c,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,27°C,warmer,0.16,0.1522,-0.0248,gap too small,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,28°C,warmer,0.035,0.0258,-0.0213,price outside 10-30c,False
+2026-12-20T09:02:40+00:00,cape-town,2026-12-20,11am,29°C or higher,warmer,0.003,0.0018,-0.0114,price outside 10-30c,False
