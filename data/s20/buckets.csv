@@ -1099,3 +1099,14 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-20T14:10:18+00:00,toronto,2026-12-20,9am,7°C,warmer,0.346,0.1594,-0.208,price outside 10-30c,False
 2026-12-20T14:10:18+00:00,toronto,2026-12-20,9am,8°C,warmer,0.033,0.0248,-0.0198,price outside 10-30c,False
 2026-12-20T14:10:18+00:00,toronto,2026-12-20,9am,9°C or higher,warmer,0.001,0.0014,-0.0096,price outside 10-30c,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,15°C or below,colder,0.003,0.0,-0.0131,colder bucket,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,16°C,colder,0.003,0.0,-0.0131,colder bucket,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,17°C,colder,0.003,0.0,-0.0131,colder bucket,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,18°C,colder,0.003,0.0,-0.0131,colder bucket,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,19°C,colder,0.005,0.0003,-0.0155,colder bucket,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,20°C,colder,0.012,0.0096,-0.0135,colder bucket,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,21°C,colder,0.07,0.1066,0.0229,colder bucket,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,22°C,forecast,0.445,0.3621,-0.1053,price outside 10-30c,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,23°C,warmer,0.405,0.3826,-0.0446,price outside 10-30c,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,24°C,warmer,0.11,0.1258,0.0005,gap too small,False
+2026-12-20T15:02:30+00:00,mexico-city,2026-12-20,9am,25°C or higher,warmer,0.014,0.0131,-0.0121,price outside 10-30c,False
