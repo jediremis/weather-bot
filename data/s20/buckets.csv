@@ -1220,3 +1220,14 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,10°C,warmer,0.26,0.1569,-0.123,gap too small,False
 2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,11°C,warmer,0.07,0.0479,-0.0358,price outside 10-30c,False
 2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,12°C or higher,warmer,0.009,0.0088,-0.0106,price outside 10-30c,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,-2°C or below,colder,0.001,0.0,-0.0115,colder bucket,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,-1°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,0°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,1°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,2°C,colder,0.001,0.0004,-0.0107,colder bucket,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,3°C,colder,0.003,0.0136,0.0005,colder bucket,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,4°C,colder,0.051,0.1397,0.0753,colder bucket,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,5°C,forecast,0.49,0.4084,-0.1041,price outside 10-30c,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,6°C,warmer,0.465,0.3467,-0.1407,price outside 10-30c,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,7°C,warmer,0.004,0.0852,0.071,price outside 10-30c,False
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,8°C or higher,warmer,0.001,0.006,-0.0055,price outside 10-30c,False

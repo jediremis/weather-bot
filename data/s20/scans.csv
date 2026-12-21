@@ -199,3 +199,5 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-20T22:12:22+00:00,wellington,2026-12-21,11am,20.03,21.5,0.81,69.1,0.3,True,Paraparaumu Aerodrome 20 Dec 12Z,with balloon,False,11,"22°C: model 39%, price 15c, gap 22 pts (SIGNAL)"
 2026-12-21T06:02:35+00:00,jeddah,2026-12-21,9am,32.17,33.28,0.9,35.1,0.0,False,King Abdulaziz Airport 21 Dec 00Z,with balloon,False,,
 2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,8.07,8.49,1.27,82.8,0.0,True,no balloon,no-balloon backup,False,11,"8°C: model 29%, price 24c, gap 3 pts (gap too small)"
+2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,5.06,5.37,0.85,100.0,4.93,True,Jokioinen Observatory 21 Dec 00Z,with balloon,False,11,"7°C: model 9%, price 0c, gap 7 pts (price outside 10-30c)"
+2026-12-21T07:03:07+00:00,cape-town,2026-12-21,9am,26.14,26.21,0.86,51.7,0.03,False,Cape Town Intnl. Airport 21 Dec 00Z,with balloon,False,,
