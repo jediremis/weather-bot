@@ -1385,3 +1385,14 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-21T14:13:28+00:00,panama-city,2026-12-21,9am,35°C,warmer,0.006,0.0059,-0.0109,price outside 10-30c,False
 2026-12-21T14:13:28+00:00,panama-city,2026-12-21,9am,36°C,warmer,0.003,0.0002,-0.0129,price outside 10-30c,False
 2026-12-21T14:13:28+00:00,panama-city,2026-12-21,9am,37°C or higher,warmer,,0.0,,no price,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,16°C or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,17°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,18°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,19°C,colder,0.003,0.0002,-0.0134,colder bucket,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,20°C,colder,0.014,0.0096,-0.0156,colder bucket,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,21°C,colder,0.065,0.1086,0.0302,colder bucket,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,22°C,forecast,0.415,0.3689,-0.0684,price outside 10-30c,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,23°C,warmer,0.42,0.3812,-0.0611,price outside 10-30c,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,24°C,warmer,0.06,0.1199,0.0467,price outside 10-30c,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,25°C,warmer,0.014,0.0113,-0.0139,price outside 10-30c,False
+2026-12-21T15:03:05+00:00,mexico-city,2026-12-21,9am,26°C or higher,warmer,0.008,0.0003,-0.0186,price outside 10-30c,False
