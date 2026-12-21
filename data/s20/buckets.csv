@@ -1231,3 +1231,58 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,6°C,warmer,0.465,0.3467,-0.1407,price outside 10-30c,False
 2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,7°C,warmer,0.004,0.0852,0.071,price outside 10-30c,False
 2026-12-21T07:02:55+00:00,helsinki,2026-12-21,9am,8°C or higher,warmer,0.001,0.006,-0.0055,price outside 10-30c,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,3°C or below,colder,0.001,0.0,-0.0115,colder bucket,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,4°C,colder,0.001,0.0,-0.0115,colder bucket,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,5°C,colder,0.001,0.0,-0.0115,colder bucket,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,6°C,colder,0.001,0.0001,-0.0115,colder bucket,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,7°C,colder,0.001,0.0039,-0.0077,colder bucket,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,8°C,colder,0.001,0.0697,0.0586,colder bucket,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,9°C,forecast,0.535,0.3317,-0.2257,price outside 10-30c,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,10°C,warmer,0.455,0.4288,-0.0487,price outside 10-30c,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,11°C,warmer,0.013,0.1513,0.1272,price outside 10-30c,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,12°C,warmer,0.001,0.0143,0.0027,price outside 10-30c,False
+2026-12-21T08:02:34+00:00,paris,2026-12-21,9am,13°C or higher,warmer,0.001,0.0003,-0.0112,price outside 10-30c,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,1°C or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,2°C,colder,0.003,0.0012,-0.0119,colder bucket,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,3°C,colder,0.012,0.0175,-0.0056,colder bucket,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,4°C,colder,0.063,0.1089,0.0326,colder bucket,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,5°C,forecast,0.255,0.2954,0.0207,gap too small,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,6°C,warmer,0.405,0.3501,-0.077,price outside 10-30c,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,7°C,warmer,0.22,0.1816,-0.0573,gap too small,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,8°C,warmer,0.038,0.041,-0.0098,price outside 10-30c,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,9°C,warmer,0.003,0.004,-0.0096,price outside 10-30c,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,10°C,warmer,0.002,0.0002,-0.0124,price outside 10-30c,False
+2026-12-21T08:02:50+00:00,munich,2026-12-21,9am,11°C or higher,warmer,0.001,0.0,-0.0115,price outside 10-30c,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,2°C or below,colder,0.001,0.0,-0.0115,colder bucket,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,3°C,colder,0.001,0.0,-0.0115,colder bucket,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,4°C,colder,0.002,0.0008,-0.0118,colder bucket,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,5°C,colder,0.003,0.0083,-0.0054,colder bucket,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,6°C,colder,0.005,0.0488,0.0325,colder bucket,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,7°C,colder,0.076,0.1587,0.0687,colder bucket,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,8°C,forecast,0.21,0.2855,0.0569,gap too small,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,9°C,warmer,0.39,0.2844,-0.1276,price outside 10-30c,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,10°C,warmer,0.325,0.1569,-0.1892,price outside 10-30c,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,11°C,warmer,0.06,0.0479,-0.0254,price outside 10-30c,False
+2026-12-21T08:02:53+00:00,ankara,2026-12-21,11am,12°C or higher,warmer,0.007,0.0088,-0.009,price outside 10-30c,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,4°C or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,5°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,6°C,colder,0.001,0.001,-0.01,colder bucket,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,7°C,colder,0.016,0.0246,-0.0027,colder bucket,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,8°C,colder,0.2,0.1786,-0.0397,colder bucket,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,9°C,forecast,0.585,0.4122,-0.1948,price outside 10-30c,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,10°C,warmer,0.18,0.3056,0.1079,gap too small,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,11°C,warmer,0.015,0.0724,0.0462,price outside 10-30c,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,12°C,warmer,0.002,0.0054,-0.0072,price outside 10-30c,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,13°C,warmer,0.002,0.0001,-0.0125,price outside 10-30c,False
+2026-12-21T08:03:22+00:00,madrid,2026-12-21,9am,14°C or higher,warmer,0.002,0.0,-0.0121,price outside 10-30c,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,5°C or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,6°C,colder,0.001,0.0002,-0.0108,colder bucket,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,7°C,colder,0.004,0.0047,-0.01,colder bucket,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,8°C,colder,0.021,0.0464,0.0144,colder bucket,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,9°C,forecast,0.065,0.1968,0.1183,price outside 10-30c,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,10°C,warmer,0.305,0.359,0.0332,price outside 10-30c,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,11°C,warmer,0.47,0.2825,-0.21,price outside 10-30c,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,12°C,warmer,0.13,0.0957,-0.0503,gap too small,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,13°C,warmer,0.003,0.0139,0.0002,price outside 10-30c,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,14°C,warmer,0.002,0.0009,-0.0112,price outside 10-30c,False
+2026-12-21T08:03:31+00:00,milan,2026-12-21,9am,15°C or higher,warmer,0.001,0.0,-0.011,price outside 10-30c,False
