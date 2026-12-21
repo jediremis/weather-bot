@@ -1531,9 +1531,10 @@
   "los-angeles:2026-12-21:9am:fails": 3,
   "san-francisco:2026-12-21:9am:fails": 3,
   "seattle:2026-12-21:9am:fails": 3,
-  "los-angeles:2026-12-21:11am:fails": 2,
-  "san-francisco:2026-12-21:11am:fails": 2,
-  "seattle:2026-12-21:11am:fails": 2
+  "los-angeles:2026-12-21:11am:fails": 3,
+  "san-francisco:2026-12-21:11am:fails": 3,
+  "seattle:2026-12-21:11am:fails": 3,
+  "wellington:2026-12-22:9am:fails": 1
  },
  "summary_sent": "2026-12-21"
 }
