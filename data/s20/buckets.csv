@@ -1209,3 +1209,14 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-20T22:12:22+00:00,wellington,2026-12-21,11am,22°C,warmer,0.15,0.3909,0.2242,SIGNAL,False
 2026-12-20T22:12:22+00:00,wellington,2026-12-21,11am,23°C,warmer,0.011,0.1025,0.0805,price outside 10-30c,False
 2026-12-20T22:12:22+00:00,wellington,2026-12-21,11am,24°C or higher,warmer,0.003,0.0069,-0.0067,price outside 10-30c,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,2°C or below,colder,0.002,0.0,-0.0121,colder bucket,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,3°C,colder,0.002,0.0,-0.012,colder bucket,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,4°C,colder,0.003,0.0008,-0.0123,colder bucket,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,5°C,colder,0.004,0.0083,-0.0059,colder bucket,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,6°C,colder,0.009,0.0488,0.0294,colder bucket,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,7°C,colder,0.085,0.1587,0.0594,colder bucket,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,8°C,forecast,0.235,0.2855,0.0312,gap too small,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,9°C,warmer,0.38,0.2844,-0.1175,price outside 10-30c,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,10°C,warmer,0.26,0.1569,-0.123,gap too small,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,11°C,warmer,0.07,0.0479,-0.0358,price outside 10-30c,False
+2026-12-21T06:02:49+00:00,ankara,2026-12-21,9am,12°C or higher,warmer,0.009,0.0088,-0.0106,price outside 10-30c,False
