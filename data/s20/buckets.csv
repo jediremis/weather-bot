@@ -1616,3 +1616,36 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-22T14:04:08+00:00,panama-city,2026-12-22,9am,36°C,warmer,0.006,0.0046,-0.0127,price outside 10-30c,False
 2026-12-22T14:04:08+00:00,panama-city,2026-12-22,9am,37°C,warmer,0.001,0.0002,-0.0108,price outside 10-30c,False
 2026-12-22T14:04:08+00:00,panama-city,2026-12-22,9am,38°C or higher,warmer,,0.0,,no price,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,69°F or below,colder,0.002,0.0,-0.0126,colder bucket,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,70°F to 71°F,colder,,0.0,,colder bucket,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,72°F to 73°F,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,74°F to 75°F,colder,0.001,0.0019,-0.0091,colder bucket,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,76°F to 77°F,colder,0.001,0.1119,0.1009,colder bucket,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,78°F to 79°F,forecast,0.55,0.5705,-0.0018,price outside 10-30c,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,80°F to 81°F,warmer,0.44,0.3005,-0.1619,price outside 10-30c,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,82°F to 83°F,warmer,0.025,0.0151,-0.0216,price outside 10-30c,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,84°F to 85°F,warmer,0.002,0.0001,-0.0125,price outside 10-30c,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,86°F to 87°F,warmer,0.001,0.0,-0.011,price outside 10-30c,False
+2026-12-22T16:00:24+00:00,miami,2026-12-22,11am,88°F or higher,warmer,0.002,0.0,-0.0126,price outside 10-30c,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,-2°C or below,colder,,0.0,,colder bucket,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,-1°C,colder,,0.0,,colder bucket,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,0°C,colder,,0.0,,colder bucket,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,1°C,colder,,0.0,,colder bucket,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,2°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,3°C,colder,0.001,0.001,-0.0101,colder bucket,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,4°C,colder,0.004,0.02,0.0048,colder bucket,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,5°C,forecast,0.13,0.1453,-0.0007,gap too small,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,6°C,warmer,0.58,0.3722,-0.2299,price outside 10-30c,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,7°C,warmer,0.29,0.3389,0.0284,gap too small,False
+2026-12-22T16:00:27+00:00,toronto,2026-12-22,11am,8°C or higher,warmer,0.029,0.1226,0.0812,price outside 10-30c,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,28°C or below,colder,,0.0,,colder bucket,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,29°C,colder,0.001,0.0005,-0.0105,colder bucket,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,30°C,colder,0.001,0.01,-0.0011,colder bucket,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,31°C,colder,0.001,0.0814,0.0704,colder bucket,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,32°C,forecast,0.385,0.2714,-0.1355,price outside 10-30c,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,33°C,warmer,0.39,0.3724,-0.0396,price outside 10-30c,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,34°C,warmer,0.1,0.2106,0.0957,gap too small,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,35°C,warmer,0.009,0.0489,0.029,price outside 10-30c,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,36°C,warmer,0.003,0.0046,-0.009,price outside 10-30c,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,37°C,warmer,0.001,0.0002,-0.0108,price outside 10-30c,False
+2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,38°C or higher,warmer,,0.0,,no price,False
