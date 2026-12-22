@@ -235,3 +235,6 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-22T08:04:21+00:00,ankara,2026-12-22,11am,6.87,7.33,1.12,83.2,0.47,True,no balloon,no-balloon backup,False,11,"8°C: model 29%, price 19c, gap 8 pts (gap too small)"
 2026-12-22T08:04:35+00:00,madrid,2026-12-22,9am,10.93,11.51,1.07,82.6,0.27,True,no balloon,no-balloon backup,False,11,"11°C: model 32%, price 30c, gap 1 pts (gap too small)"
 2026-12-22T08:04:47+00:00,milan,2026-12-22,9am,8.83,9.52,1.12,76.1,0.0,True,Novara/Cameri 22 Dec 00Z,with balloon,False,11,"10°C: model 32%, price 27c, gap 2 pts (gap too small)"
+2026-12-22T09:02:28+00:00,london,2026-12-22,9am,7.97,8.12,0.86,40.2,0.0,False,Herstmonceux 22 Dec 00Z,with balloon,False,,
+2026-12-22T09:02:28+00:00,helsinki,2026-12-22,11am,4.94,5.41,0.76,95.0,0.0,True,Jokioinen Observatory 22 Dec 00Z,with balloon,False,11,"6°C: model 38%, price 1c, gap 36 pts (price outside 10-30c)"
+2026-12-22T09:02:33+00:00,cape-town,2026-12-22,11am,21.93,22.16,0.84,91.1,1.09,True,Cape Town Intnl. Airport 22 Dec 00Z,with balloon,False,11,"23°C: model 29%, price 5c, gap 23 pts (price outside 10-30c)"
