@@ -247,3 +247,4 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-22T14:03:34+00:00,miami,2026-12-22,9am,77.93,78.93,1.19,78.1,1.72,True,Miami; Fl (72202-0) 22 Dec 00Z,with balloon,False,11,"78°F to 79°F: model 57%, price 46c, gap 9 pts (price outside 10-30c)"
 2026-12-22T14:03:56+00:00,toronto,2026-12-22,9am,5.49,6.41,0.94,83.5,0.0,True,Buffalo/Greater Buffalo Int.; 22 Dec 00Z,with balloon,False,11,"5°C: model 15%, price 12c, gap 1 pts (gap too small)"
 2026-12-22T14:04:08+00:00,panama-city,2026-12-22,9am,32.44,32.86,1.02,92.2,0.68,True,no balloon,no-balloon backup,False,11,"34°C: model 21%, price 12c, gap 8 pts (gap too small)"
+2026-12-22T15:02:49+00:00,mexico-city,2026-12-22,9am,24.54,24.71,0.89,12.2,0.0,False,Aerop. Internacional Mexico; D 22 Dec 12Z,with balloon,False,,
