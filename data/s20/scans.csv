@@ -242,3 +242,4 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-22T10:02:42+00:00,munich,2026-12-22,11am,3.46,3.19,1.31,69.4,0.0,True,no balloon,no-balloon backup,False,11,"4°C: model 25%, price 25c, gap -2 pts (gap too small)"
 2026-12-22T10:02:44+00:00,madrid,2026-12-22,11am,10.93,11.51,1.07,82.6,0.27,True,no balloon,no-balloon backup,False,11,"11°C: model 32%, price 24c, gap 7 pts (gap too small)"
 2026-12-22T10:02:47+00:00,milan,2026-12-22,11am,8.83,9.52,1.12,76.1,0.0,True,Novara/Cameri 22 Dec 00Z,with balloon,False,11,"10°C: model 32%, price 22c, gap 7 pts (gap too small)"
+2026-12-22T11:02:33+00:00,london,2026-12-22,11am,7.97,8.12,0.86,40.2,0.0,False,Herstmonceux 22 Dec 00Z,with balloon,False,,
