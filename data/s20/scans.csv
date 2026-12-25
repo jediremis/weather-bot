@@ -254,3 +254,4 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-22T16:00:31+00:00,panama-city,2026-12-22,11am,32.44,32.86,1.02,92.2,0.68,True,no balloon,no-balloon backup,False,11,"34°C: model 21%, price 10c, gap 10 pts (gap too small)"
 2026-12-23T15:55:11+00:00,mexico-city,2026-12-23,9am,24.47,24.56,0.87,29.8,0.05,False,Aerop. Internacional Mexico; D 23 Dec 12Z,with balloon,False,,
 2026-12-24T15:48:18+00:00,mexico-city,2026-12-24,9am,24.16,24.36,0.88,74.7,0.07,True,Aerop. Internacional Mexico; D 24 Dec 12Z,with balloon,False,11,"24°C: model 40%, price 13c, gap 25 pts (SIGNAL)"
+2026-12-25T15:53:30+00:00,mexico-city,2026-12-25,9am,21.04,21.32,0.89,46.3,0.08,False,Aerop. Internacional Mexico; D 25 Dec 12Z,with balloon,False,,
