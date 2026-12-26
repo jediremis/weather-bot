@@ -1660,3 +1660,25 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-24T15:48:18+00:00,mexico-city,2026-12-24,9am,25°C,warmer,0.049,0.3384,0.2771,price outside 10-30c,False
 2026-12-24T15:48:18+00:00,mexico-city,2026-12-24,9am,26°C,warmer,0.011,0.0888,0.0668,price outside 10-30c,False
 2026-12-24T15:48:18+00:00,mexico-city,2026-12-24,9am,27°C or higher,warmer,0.002,0.0073,-0.0048,price outside 10-30c,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,65°F or below,colder,0.001,0.0,-0.0115,colder bucket,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,66°F to 67°F,colder,0.001,0.0,-0.0115,colder bucket,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,68°F to 69°F,colder,0.001,0.0,-0.0115,colder bucket,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,70°F to 71°F,colder,0.013,0.0023,-0.0213,colder bucket,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,72°F to 73°F,colder,0.21,0.0812,-0.1474,colder bucket,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,74°F to 75°F,forecast,0.6,0.4431,-0.1788,price outside 10-30c,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,76°F to 77°F,warmer,0.18,0.4085,0.2108,SIGNAL,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,78°F to 79°F,warmer,0.015,0.0633,0.0376,price outside 10-30c,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,80°F to 81°F,warmer,0.003,0.0015,-0.0116,price outside 10-30c,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,82°F to 83°F,warmer,0.001,0.0,-0.0115,price outside 10-30c,False
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,84°F or higher,warmer,0.001,0.0,-0.0115,price outside 10-30c,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,0°C or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,1°C,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,2°C,colder,0.001,0.0004,-0.0107,colder bucket,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,3°C,colder,0.001,0.0099,-0.0011,colder bucket,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,4°C,forecast,0.024,0.0943,0.0587,price outside 10-30c,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,5°C,warmer,0.223,0.3181,0.0767,gap too small,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,6°C,warmer,0.51,0.384,-0.1484,price outside 10-30c,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,7°C,warmer,0.235,0.1663,-0.0879,gap too small,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,8°C,warmer,0.022,0.0256,-0.0079,price outside 10-30c,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,9°C,warmer,0.003,0.0014,-0.0117,price outside 10-30c,False
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,10°C or higher,warmer,0.001,0.0,-0.011,price outside 10-30c,False

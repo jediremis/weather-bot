@@ -255,3 +255,8 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-23T15:55:11+00:00,mexico-city,2026-12-23,9am,24.47,24.56,0.87,29.8,0.05,False,Aerop. Internacional Mexico; D 23 Dec 12Z,with balloon,False,,
 2026-12-24T15:48:18+00:00,mexico-city,2026-12-24,9am,24.16,24.36,0.88,74.7,0.07,True,Aerop. Internacional Mexico; D 24 Dec 12Z,with balloon,False,11,"24°C: model 40%, price 13c, gap 25 pts (SIGNAL)"
 2026-12-25T15:53:30+00:00,mexico-city,2026-12-25,9am,21.04,21.32,0.89,46.3,0.08,False,Aerop. Internacional Mexico; D 25 Dec 12Z,with balloon,False,,
+2026-12-26T15:01:55+00:00,nyc,2026-12-26,9am,43.83,46.22,1.9,51.0,0.0,False,Upton; Ny. 26 Dec 00Z,with balloon,False,,
+2026-12-26T15:03:46+00:00,miami,2026-12-26,9am,74.22,75.41,1.38,81.7,0.0,True,no balloon,no-balloon backup,False,11,"76°F to 77°F: model 41%, price 18c, gap 21 pts (SIGNAL)"
+2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,4.31,5.68,0.94,89.4,0.03,True,Buffalo/Greater Buffalo Int.; 26 Dec 00Z,with balloon,False,11,"5°C: model 32%, price 22c, gap 8 pts (gap too small)"
+2026-12-26T15:04:55+00:00,panama-city,2026-12-26,9am,32.17,32.47,1.0,32.9,0.16,False,no balloon,no-balloon backup,False,,
+2026-12-26T15:05:05+00:00,mexico-city,2026-12-26,9am,22.74,22.91,0.89,10.3,0.0,False,Aerop. Internacional Mexico; D 26 Dec 12Z,with balloon,False,,
