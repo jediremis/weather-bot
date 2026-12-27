@@ -1,185 +1,5 @@
 {
  "model": {
-  "wellington:2026-12-21": {
-   "mu": 20.02857142857143,
-   "shift": 1.4721253853569172,
-   "spread": 0.8127378459712928,
-   "centre": 21.500696813928347,
-   "fcb": 20,
-   "balloon": "Paraparaumu Aerodrome 20 Dec 12Z",
-   "model": "with balloon",
-   "cloud": 69.1,
-   "rain": 0.3,
-   "wet": true
-  },
-  "jeddah:2026-12-21": {
-   "mu": 32.17142857142857,
-   "shift": 1.107675237406372,
-   "spread": 0.9014382783481514,
-   "centre": 33.27910380883494,
-   "fcb": 32,
-   "balloon": "King Abdulaziz Airport 21 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 35.1,
-   "rain": 0.0,
-   "wet": false
-  },
-  "ankara:2026-12-21": {
-   "mu": 8.071428571428573,
-   "shift": 0.422294560395376,
-   "spread": 1.267378898810846,
-   "centre": 8.493723131823948,
-   "fcb": 8,
-   "balloon": "no balloon",
-   "model": "no-balloon backup",
-   "cloud": 82.8,
-   "rain": 0.0,
-   "wet": true
-  },
-  "helsinki:2026-12-21": {
-   "mu": 5.057142857142857,
-   "shift": 0.31020939350251187,
-   "spread": 0.8495414226253811,
-   "centre": 5.367352250645369,
-   "fcb": 5,
-   "balloon": "Jokioinen Observatory 21 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 100.0,
-   "rain": 4.93,
-   "wet": true
-  },
-  "cape-town:2026-12-21": {
-   "mu": 26.14285714285714,
-   "shift": 0.06289048655047902,
-   "spread": 0.8648498010380896,
-   "centre": 26.205747629407618,
-   "fcb": 26,
-   "balloon": "Cape Town Intnl. Airport 21 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 51.7,
-   "rain": 0.03,
-   "wet": false
-  },
-  "paris:2026-12-21": {
-   "mu": 9.12857142857143,
-   "shift": 0.5694712735120109,
-   "spread": 0.8264384419168183,
-   "centre": 9.698042702083441,
-   "fcb": 9,
-   "balloon": "Trappes 21 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 93.6,
-   "rain": 0.13,
-   "wet": true
-  },
-  "munich:2026-12-21": {
-   "mu": 5.457142857142857,
-   "shift": 0.24852437560823065,
-   "spread": 1.0598811769759884,
-   "centre": 5.705667232751088,
-   "fcb": 5,
-   "balloon": "Oberschleia Heim (Aerology) 21 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 94.0,
-   "rain": 0.28,
-   "wet": true
-  },
-  "madrid:2026-12-21": {
-   "mu": 8.685714285714285,
-   "shift": 0.5504829877736561,
-   "spread": 0.8905832229320765,
-   "centre": 9.23619727348794,
-   "fcb": 9,
-   "balloon": "no balloon",
-   "model": "no-balloon backup",
-   "cloud": 97.6,
-   "rain": 0.14,
-   "wet": true
-  },
-  "milan:2026-12-21": {
-   "mu": 9.285714285714286,
-   "shift": 0.9291383996592539,
-   "spread": 1.04997613529408,
-   "centre": 10.21485268537354,
-   "fcb": 9,
-   "balloon": "Novara/Cameri 21 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 71.4,
-   "rain": 0.58,
-   "wet": true
-  },
-  "london:2026-12-21": {
-   "mu": 9.157142857142857,
-   "shift": 0.1737047882704783,
-   "spread": 0.8875856861891973,
-   "centre": 9.330847645413336,
-   "fcb": 9,
-   "balloon": "Herstmonceux 21 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 97.4,
-   "rain": 2.78,
-   "wet": true
-  },
-  "nyc:2026-12-21": {
-   "mu": 49.58857142857143,
-   "shift": 2.104503505247858,
-   "spread": 1.918349757797372,
-   "centre": 51.69307493381928,
-   "fcb": 25,
-   "balloon": "Upton; Ny. 21 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 7.4,
-   "rain": -0.03,
-   "wet": false
-  },
-  "miami:2026-12-21": {
-   "mu": 74.71142857142857,
-   "shift": 1.33424535316074,
-   "spread": 1.2213620722864558,
-   "centre": 76.04567392458931,
-   "fcb": 37,
-   "balloon": "Miami; Fl (72202-0) 21 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 98.9,
-   "rain": 0.09,
-   "wet": true
-  },
-  "toronto:2026-12-21": {
-   "mu": 3.914285714285714,
-   "shift": 1.0761608342697473,
-   "spread": 0.8690691311376574,
-   "centre": 4.990446548555461,
-   "fcb": 4,
-   "balloon": "Buffalo/Greater Buffalo Int.; 21 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 19.4,
-   "rain": 0.0,
-   "wet": false
-  },
-  "panama-city:2026-12-21": {
-   "mu": 31.471428571428568,
-   "shift": 0.4792686334415476,
-   "spread": 1.017111094974185,
-   "centre": 31.950697204870117,
-   "fcb": 31,
-   "balloon": "no balloon",
-   "model": "no-balloon backup",
-   "cloud": 74.7,
-   "rain": 0.53,
-   "wet": true
-  },
-  "mexico-city:2026-12-21": {
-   "mu": 22.414285714285715,
-   "shift": 0.11340529352978299,
-   "spread": 0.8688018659278731,
-   "centre": 22.5276910078155,
-   "fcb": 22,
-   "balloon": "Aerop. Internacional Mexico; D 21 Dec 12Z",
-   "model": "with balloon",
-   "cloud": 81.6,
-   "rain": 0.02,
-   "wet": true
-  },
   "jeddah:2026-12-22": {
    "mu": 32.785714285714285,
    "shift": 1.1223279708911604,
@@ -443,39 +263,21 @@
    "cloud": 10.3,
    "rain": 0.0,
    "wet": false
+  },
+  "mexico-city:2026-12-27": {
+   "mu": 19.02857142857143,
+   "shift": 0.2942539368237903,
+   "spread": 0.8876806773689362,
+   "centre": 19.322825365395218,
+   "fcb": 19,
+   "balloon": "no balloon",
+   "model": "no-balloon backup",
+   "cloud": 0.3,
+   "rain": 0.0,
+   "wet": false
   }
  },
  "done": {
-  "wellington:2026-12-21:9am": "2026-12-20T20:02:59+00:00",
-  "wellington:2026-12-21:11am": "2026-12-20T22:12:26+00:00",
-  "jeddah:2026-12-21:9am": "2026-12-21T06:02:35+00:00",
-  "ankara:2026-12-21:9am": "2026-12-21T06:02:51+00:00",
-  "helsinki:2026-12-21:9am": "2026-12-21T07:02:57+00:00",
-  "cape-town:2026-12-21:9am": "2026-12-21T07:03:07+00:00",
-  "paris:2026-12-21:9am": "2026-12-21T08:02:40+00:00",
-  "munich:2026-12-21:9am": "2026-12-21T08:02:53+00:00",
-  "jeddah:2026-12-21:11am": "2026-12-21T08:02:53+00:00",
-  "ankara:2026-12-21:11am": "2026-12-21T08:02:56+00:00",
-  "madrid:2026-12-21:9am": "2026-12-21T08:03:24+00:00",
-  "milan:2026-12-21:9am": "2026-12-21T08:03:34+00:00",
-  "london:2026-12-21:9am": "2026-12-21T09:03:05+00:00",
-  "helsinki:2026-12-21:11am": "2026-12-21T09:03:07+00:00",
-  "cape-town:2026-12-21:11am": "2026-12-21T09:03:07+00:00",
-  "paris:2026-12-21:11am": "2026-12-21T10:02:32+00:00",
-  "munich:2026-12-21:11am": "2026-12-21T10:02:34+00:00",
-  "madrid:2026-12-21:11am": "2026-12-21T10:02:36+00:00",
-  "milan:2026-12-21:11am": "2026-12-21T10:02:38+00:00",
-  "london:2026-12-21:11am": "2026-12-21T11:02:25+00:00",
-  "nyc:2026-12-21:9am": "2026-12-21T14:12:57+00:00",
-  "miami:2026-12-21:9am": "2026-12-21T14:13:06+00:00",
-  "toronto:2026-12-21:9am": "2026-12-21T14:13:16+00:00",
-  "panama-city:2026-12-21:9am": "2026-12-21T14:13:30+00:00",
-  "mexico-city:2026-12-21:9am": "2026-12-21T15:03:07+00:00",
-  "nyc:2026-12-21:11am": "2026-12-21T16:02:27+00:00",
-  "miami:2026-12-21:11am": "2026-12-21T16:02:32+00:00",
-  "toronto:2026-12-21:11am": "2026-12-21T16:02:32+00:00",
-  "panama-city:2026-12-21:11am": "2026-12-21T16:02:34+00:00",
-  "mexico-city:2026-12-21:11am": "2026-12-21T17:06:24+00:00",
   "jeddah:2026-12-22:9am": "2026-12-22T06:02:36+00:00",
   "ankara:2026-12-22:9am": "2026-12-22T06:02:45+00:00",
   "helsinki:2026-12-22:9am": "2026-12-22T07:03:15+00:00",
@@ -510,15 +312,10 @@
   "miami:2026-12-26:9am": "2026-12-26T15:03:50+00:00",
   "toronto:2026-12-26:9am": "2026-12-26T15:04:25+00:00",
   "panama-city:2026-12-26:9am": "2026-12-26T15:04:55+00:00",
-  "mexico-city:2026-12-26:9am": "2026-12-26T15:05:05+00:00"
+  "mexico-city:2026-12-26:9am": "2026-12-26T15:05:05+00:00",
+  "mexico-city:2026-12-27:9am": "2026-12-27T15:30:53+00:00"
  },
  "bought": {
-  "wellington:2026-12-21": [
-   "22\u00b0C"
-  ],
-  "miami:2026-12-21": [
-   "74\u00b0F to 75\u00b0F"
-  ],
   "mexico-city:2026-12-24": [
    "24\u00b0C"
   ],
@@ -527,12 +324,6 @@
   ]
  },
  "fails": {
-  "los-angeles:2026-12-21:9am:fails": 3,
-  "san-francisco:2026-12-21:9am:fails": 3,
-  "seattle:2026-12-21:9am:fails": 3,
-  "los-angeles:2026-12-21:11am:fails": 4,
-  "san-francisco:2026-12-21:11am:fails": 4,
-  "seattle:2026-12-21:11am:fails": 4,
   "wellington:2026-12-22:9am:fails": 2,
   "wellington:2026-12-22:11am:fails": 2
  },
