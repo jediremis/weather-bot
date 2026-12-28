@@ -1682,3 +1682,36 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,8°C,warmer,0.022,0.0256,-0.0079,price outside 10-30c,False
 2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,9°C,warmer,0.003,0.0014,-0.0117,price outside 10-30c,False
 2026-12-26T15:04:23+00:00,toronto,2026-12-26,9am,10°C or higher,warmer,0.001,0.0,-0.011,price outside 10-30c,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,63°F or below,colder,0.001,0.0001,-0.0109,colder bucket,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,64°F to 65°F,colder,0.002,0.0032,-0.0094,colder bucket,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,66°F to 67°F,colder,0.025,0.0421,0.0054,colder bucket,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,68°F to 69°F,forecast,0.275,0.2073,-0.0878,gap too small,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,70°F to 71°F,warmer,0.595,0.3877,-0.2292,price outside 10-30c,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,72°F to 73°F,warmer,0.115,0.2766,0.1461,gap too small,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,74°F to 75°F,warmer,0.015,0.075,0.0493,price outside 10-30c,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,76°F to 77°F,warmer,0.002,0.0077,-0.0044,price outside 10-30c,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,78°F to 79°F,warmer,0.001,0.0003,-0.0107,price outside 10-30c,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,80°F to 81°F,warmer,0.001,0.0,-0.011,price outside 10-30c,False
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,82°F or higher,warmer,0.001,0.0,-0.011,price outside 10-30c,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,45°F or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,46°F to 47°F,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,48°F to 49°F,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,50°F to 51°F,colder,0.001,0.0001,-0.011,colder bucket,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,52°F to 53°F,colder,0.001,0.0027,-0.0083,colder bucket,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,54°F to 55°F,colder,0.72,0.0447,-0.6952,colder bucket,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,56°F to 57°F,forecast,0.24,0.2384,-0.021,gap too small,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,58°F to 59°F,warmer,0.037,0.4192,0.37,price outside 10-30c,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,60°F to 61°F,warmer,0.017,0.2448,0.2171,price outside 10-30c,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,62°F to 63°F,warmer,0.003,0.0471,0.034,price outside 10-30c,False
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,64°F or higher,warmer,0.002,0.003,-0.0091,price outside 10-30c,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,39°F or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,40°F to 41°F,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,42°F to 43°F,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,44°F to 45°F,colder,0.001,0.0002,-0.0108,colder bucket,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,46°F to 47°F,colder,0.001,0.0069,-0.0041,colder bucket,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,48°F to 49°F,colder,0.001,0.0783,0.0673,colder bucket,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,50°F to 51°F,forecast,0.001,0.3008,0.2898,price outside 10-30c,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,52°F to 53°F,warmer,0.001,0.3994,0.3883,price outside 10-30c,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,54°F to 55°F,warmer,0.89,0.1838,-0.7207,price outside 10-30c,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,56°F to 57°F,warmer,0.09,0.029,-0.0755,price outside 10-30c,False
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,58°F or higher,warmer,0.016,0.0016,-0.0257,price outside 10-30c,False

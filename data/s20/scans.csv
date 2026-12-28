@@ -261,3 +261,6 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-26T15:04:55+00:00,panama-city,2026-12-26,9am,32.17,32.47,1.0,32.9,0.16,False,no balloon,no-balloon backup,False,,
 2026-12-26T15:05:05+00:00,mexico-city,2026-12-26,9am,22.74,22.91,0.89,10.3,0.0,False,Aerop. Internacional Mexico; D 26 Dec 12Z,with balloon,False,,
 2026-12-27T15:30:53+00:00,mexico-city,2026-12-27,9am,19.03,19.32,0.89,0.3,0.0,False,no balloon,no-balloon backup,False,,
+2026-12-28T19:18:43+00:00,los-angeles,2026-12-28,11am,69.26,70.8,1.95,88.9,0.0,True,no balloon,no-balloon backup,False,11,"72°F to 73°F: model 28%, price 12c, gap 15 pts (gap too small)"
+2026-12-28T19:18:59+00:00,san-francisco,2026-12-28,11am,57.41,58.52,1.81,95.2,15.08,True,Oakland/Metrop. Oakland Int.; 28 Dec 12Z,with balloon,False,11,"56°F to 57°F: model 24%, price 24c, gap -2 pts (gap too small)"
+2026-12-28T19:19:20+00:00,seattle,2026-12-28,11am,50.21,52.04,1.85,99.6,0.34,True,Quillayute; Wa. 28 Dec 12Z,with balloon,False,11,"52°F to 53°F: model 40%, price 0c, gap 39 pts (price outside 10-30c)"
