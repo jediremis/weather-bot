@@ -1737,3 +1737,36 @@ time,city,day,check,bucket,position,price,model_p,gap,result,test
 2026-12-29T16:42:12+00:00,toronto,2026-12-29,11am,6°C,warmer,0.051,0.0272,-0.0372,price outside 10-30c,False
 2026-12-29T16:42:12+00:00,toronto,2026-12-29,11am,7°C,warmer,0.003,0.0012,-0.0119,price outside 10-30c,False
 2026-12-29T16:42:12+00:00,toronto,2026-12-29,11am,8°C or higher,warmer,0.002,0.0,-0.0126,price outside 10-30c,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,53°F or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,54°F to 55°F,colder,0.001,0.0001,-0.011,colder bucket,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,56°F to 57°F,colder,0.004,0.0027,-0.0125,colder bucket,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,58°F to 59°F,colder,0.026,0.0398,0.0015,colder bucket,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,60°F to 61°F,forecast,0.227,0.2077,-0.0383,gap too small,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,62°F to 63°F,warmer,0.625,0.3956,-0.251,price outside 10-30c,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,64°F to 65°F,warmer,0.15,0.2766,0.1099,gap too small,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,66°F to 67°F,warmer,0.013,0.0708,0.0472,price outside 10-30c,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,68°F to 69°F,warmer,0.001,0.0065,-0.0045,price outside 10-30c,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,70°F to 71°F,warmer,0.001,0.0002,-0.0108,price outside 10-30c,False
+2026-12-30T17:37:28+00:00,los-angeles,2026-12-30,9am,72°F or higher,warmer,0.001,0.0,-0.011,price outside 10-30c,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,47°F or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,48°F to 49°F,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,50°F to 51°F,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,52°F to 53°F,colder,0.001,0.0003,-0.0107,colder bucket,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,54°F to 55°F,colder,0.001,0.0104,-0.0006,colder bucket,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,56°F to 57°F,colder,0.001,0.1101,0.0991,colder bucket,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,58°F to 59°F,forecast,0.835,0.363,-0.4885,price outside 10-30c,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,60°F to 61°F,warmer,0.14,0.3783,0.2219,SIGNAL,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,62°F to 63°F,warmer,0.015,0.1247,0.0985,price outside 10-30c,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,64°F to 65°F,warmer,0.001,0.0128,0.0018,price outside 10-30c,False
+2026-12-30T17:37:57+00:00,san-francisco,2026-12-30,9am,66°F or higher,warmer,0.001,0.0004,-0.0106,price outside 10-30c,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,37°F or below,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,38°F to 39°F,colder,0.001,0.0,-0.011,colder bucket,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,40°F to 41°F,colder,0.001,0.0002,-0.0108,colder bucket,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,42°F to 43°F,colder,0.001,0.0106,-0.0005,colder bucket,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,44°F to 45°F,colder,0.085,0.134,0.0347,colder bucket,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,46°F to 47°F,forecast,0.405,0.4269,-0.0002,price outside 10-30c,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,48°F to 49°F,warmer,0.43,0.3506,-0.1017,price outside 10-30c,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,50°F to 51°F,warmer,0.092,0.0738,-0.0333,price outside 10-30c,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,52°F to 53°F,warmer,0.005,0.0039,-0.0124,price outside 10-30c,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,54°F to 55°F,warmer,0.003,0.0,-0.0131,price outside 10-30c,False
+2026-12-30T17:38:07+00:00,seattle,2026-12-30,9am,56°F or higher,warmer,0.001,0.0,-0.011,price outside 10-30c,False
