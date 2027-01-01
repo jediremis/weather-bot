@@ -1,65 +1,5 @@
 {
  "model": {
-  "nyc:2026-12-26": {
-   "mu": 43.82857142857143,
-   "shift": 2.3915080940266296,
-   "spread": 1.901477987799572,
-   "centre": 46.220079522598056,
-   "fcb": 22,
-   "balloon": "Upton; Ny. 26 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 51.0,
-   "rain": 0.0,
-   "wet": false
-  },
-  "miami:2026-12-26": {
-   "mu": 74.22285714285715,
-   "shift": 1.1848628553553011,
-   "spread": 1.3808175142329073,
-   "centre": 75.40771999821246,
-   "fcb": 37,
-   "balloon": "no balloon",
-   "model": "no-balloon backup",
-   "cloud": 81.7,
-   "rain": 0.0,
-   "wet": true
-  },
-  "toronto:2026-12-26": {
-   "mu": 4.314285714285714,
-   "shift": 1.3696302876306077,
-   "spread": 0.9426383338957817,
-   "centre": 5.683916001916321,
-   "fcb": 4,
-   "balloon": "Buffalo/Greater Buffalo Int.; 26 Dec 00Z",
-   "model": "with balloon",
-   "cloud": 89.4,
-   "rain": 0.03,
-   "wet": true
-  },
-  "panama-city:2026-12-26": {
-   "mu": 32.17142857142857,
-   "shift": 0.30068005467890746,
-   "spread": 0.9999088232737071,
-   "centre": 32.47210862610748,
-   "fcb": 32,
-   "balloon": "no balloon",
-   "model": "no-balloon backup",
-   "cloud": 32.9,
-   "rain": 0.16,
-   "wet": false
-  },
-  "mexico-city:2026-12-26": {
-   "mu": 22.74285714285714,
-   "shift": 0.1656860092476273,
-   "spread": 0.885325409534169,
-   "centre": 22.908543152104766,
-   "fcb": 23,
-   "balloon": "Aerop. Internacional Mexico; D 26 Dec 12Z",
-   "model": "with balloon",
-   "cloud": 10.3,
-   "rain": 0.0,
-   "wet": false
-  },
   "mexico-city:2026-12-27": {
    "mu": 19.02857142857143,
    "shift": 0.2942539368237903,
@@ -251,14 +191,57 @@
    "cloud": 85.0,
    "rain": 0.26,
    "wet": true
+  },
+  "nyc:2027-01-01": {
+   "mu": 41.59142857142857,
+   "shift": 1.5287093303539794,
+   "spread": 1.6964267324829145,
+   "centre": 43.12013790178255,
+   "fcb": 21,
+   "balloon": "Upton; Ny. 01 Jan 00Z",
+   "model": "with balloon",
+   "cloud": 50.4,
+   "rain": 0.0,
+   "wet": false
+  },
+  "miami:2027-01-01": {
+   "mu": 73.0657142857143,
+   "shift": 1.1929190243123402,
+   "spread": 1.1680561464918573,
+   "centre": 74.25863331002664,
+   "fcb": 36,
+   "balloon": "Miami; Fl (72202-0) 01 Jan 00Z",
+   "model": "with balloon",
+   "cloud": 39.2,
+   "rain": 0.0,
+   "wet": false
+  },
+  "toronto:2027-01-01": {
+   "mu": 3.357142857142857,
+   "shift": 1.35577157172041,
+   "spread": 0.9981430110293206,
+   "centre": 4.712914428863267,
+   "fcb": 3,
+   "balloon": "Buffalo/Greater Buffalo Int.; 01 Jan 00Z",
+   "model": "with balloon",
+   "cloud": 97.7,
+   "rain": 1.43,
+   "wet": true
+  },
+  "panama-city:2027-01-01": {
+   "mu": 32.142857142857146,
+   "shift": 0.36873933857613106,
+   "spread": 0.9882794707400891,
+   "centre": 32.51159648143328,
+   "fcb": 32,
+   "balloon": "no balloon",
+   "model": "no-balloon backup",
+   "cloud": 87.8,
+   "rain": 0.7,
+   "wet": true
   }
  },
  "done": {
-  "nyc:2026-12-26:9am": "2026-12-26T15:01:55+00:00",
-  "miami:2026-12-26:9am": "2026-12-26T15:03:50+00:00",
-  "toronto:2026-12-26:9am": "2026-12-26T15:04:25+00:00",
-  "panama-city:2026-12-26:9am": "2026-12-26T15:04:55+00:00",
-  "mexico-city:2026-12-26:9am": "2026-12-26T15:05:05+00:00",
   "mexico-city:2026-12-27:9am": "2026-12-27T15:30:53+00:00",
   "los-angeles:2026-12-28:11am": "2026-12-28T19:18:46+00:00",
   "san-francisco:2026-12-28:11am": "2026-12-28T19:19:02+00:00",
@@ -274,12 +257,13 @@
   "nyc:2026-12-31:11am": "2026-12-31T16:37:42+00:00",
   "miami:2026-12-31:11am": "2026-12-31T16:37:57+00:00",
   "toronto:2026-12-31:11am": "2026-12-31T16:38:41+00:00",
-  "panama-city:2026-12-31:11am": "2026-12-31T16:38:59+00:00"
+  "panama-city:2026-12-31:11am": "2026-12-31T16:38:59+00:00",
+  "nyc:2027-01-01:11am": "2027-01-01T16:51:59+00:00",
+  "miami:2027-01-01:11am": "2027-01-01T16:52:13+00:00",
+  "toronto:2027-01-01:11am": "2027-01-01T16:52:45+00:00",
+  "panama-city:2027-01-01:11am": "2027-01-01T16:53:26+00:00"
  },
  "bought": {
-  "miami:2026-12-26": [
-   "76\u00b0F to 77\u00b0F"
-  ],
   "san-francisco:2026-12-30": [
    "60\u00b0F to 61\u00b0F"
   ],

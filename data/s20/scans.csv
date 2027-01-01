@@ -276,3 +276,7 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2026-12-31T16:37:57+00:00,miami,2026-12-31,11am,70.37,72.76,1.35,53.8,0.06,False,Miami; Fl (72202-0) 31 Dec 00Z,with balloon,False,,
 2026-12-31T16:38:38+00:00,toronto,2026-12-31,11am,4.04,5.23,0.96,69.4,0.0,True,Buffalo/Greater Buffalo Int.; 31 Dec 00Z,with balloon,False,11,"6°C: model 30%, price 18c, gap 10 pts (gap too small)"
 2026-12-31T16:38:55+00:00,panama-city,2026-12-31,11am,33.01,33.26,0.99,85.0,0.26,True,no balloon,no-balloon backup,False,11,"34°C: model 30%, price 10c, gap 18 pts (SIGNAL)"
+2027-01-01T16:51:59+00:00,nyc,2027-01-01,11am,41.59,43.12,1.7,50.4,0.0,False,Upton; Ny. 01 Jan 00Z,with balloon,False,,
+2027-01-01T16:52:13+00:00,miami,2027-01-01,11am,73.07,74.26,1.17,39.2,0.0,False,Miami; Fl (72202-0) 01 Jan 00Z,with balloon,False,,
+2027-01-01T16:52:43+00:00,toronto,2027-01-01,11am,3.36,4.71,1.0,97.7,1.43,True,Buffalo/Greater Buffalo Int.; 01 Jan 00Z,with balloon,False,11,"6°C: model 18%, price 10c, gap 6 pts (gap too small)"
+2027-01-01T16:53:24+00:00,panama-city,2027-01-01,11am,32.14,32.51,0.99,87.8,0.7,True,no balloon,no-balloon backup,False,11,"34°C: model 14%, price 5c, gap 7 pts (price outside 10-30c)"
