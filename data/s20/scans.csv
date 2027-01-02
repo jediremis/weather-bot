@@ -280,3 +280,4 @@ time,city,day,check,forecast,model_centre,spread,cloud,rain,wet,balloon,model,te
 2027-01-01T16:52:13+00:00,miami,2027-01-01,11am,73.07,74.26,1.17,39.2,0.0,False,Miami; Fl (72202-0) 01 Jan 00Z,with balloon,False,,
 2027-01-01T16:52:43+00:00,toronto,2027-01-01,11am,3.36,4.71,1.0,97.7,1.43,True,Buffalo/Greater Buffalo Int.; 01 Jan 00Z,with balloon,False,11,"6°C: model 18%, price 10c, gap 6 pts (gap too small)"
 2027-01-01T16:53:24+00:00,panama-city,2027-01-01,11am,32.14,32.51,0.99,87.8,0.7,True,no balloon,no-balloon backup,False,11,"34°C: model 14%, price 5c, gap 7 pts (price outside 10-30c)"
+2027-01-02T15:36:49+00:00,mexico-city,2027-01-02,9am,24.17,24.37,0.89,16.7,0.0,False,Aerop. Internacional Mexico; D 02 Jan 12Z,with balloon,False,,
